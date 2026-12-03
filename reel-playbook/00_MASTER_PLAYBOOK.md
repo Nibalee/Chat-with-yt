@@ -192,6 +192,7 @@ The evidence, all from search snippets:
 | Cutting | [05 Editing playbook](05_editing_playbook.md) §3–5 → `series/EP01/edit_notes.md` | Cut rules, timeline skeleton, NLE steps, safe zones |
 | Generating | [06 Production pipeline](06_production_pipeline.md) §2–6, §8 → `series/EP01/shot_list.md`, `budget.md` | Tools, the pipeline, prompt templates, generation, cost and hour budgets, QC gates |
 | Posting and earning | [07 Distribution and monetization](07_distribution_and_monetization.md) §3–6 → `series/EP01/publish_kit.md` | Platform priority, captions, cover, comments, KPIs, monetisation thresholds, compliance |
+| Components, sections, build order, Higgsfield models | [08 Component map](08_COMPONENT_MAP.md) | The 15 layers, the 11 sections, the layer × section matrix, asset inventory, gates G0–G9, model per layer |
 | Starting from zero | This page → `series/SERIES_BIBLE.md` → `series/EP01/` in the order script → hook_variants → shot_list → ui_spec → sound_and_voice → edit_notes → publish_kit → budget | — |
 
 **Assets:**
