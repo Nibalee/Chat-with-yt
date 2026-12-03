@@ -29,7 +29,7 @@ np.save(D+'/audio/f0_shs.npy',np.vstack([ts,best,act]))
 pi=np.interp(ts,t,np.nan_to_num(f0))
 agree=act&(pi>0)&(np.abs(12*np.log2(np.maximum(pi,1)/best))<1.0)
 print('frames active',act.sum(),' pyin agrees with SHS (within 1 st):',agree.sum())
-F=best[agree]; T=ts[agree]
+F=best[agree]; T=ts[agree]; np.save(D+'/audio/f0_consensus.npy',np.vstack([T,F]))
 st=12*np.log2(F/100)
 print('Consensus F0 percentiles 5/25/50/75/95:',np.percentile(F,[5,25,50,75,95]).round(1),' mean',F.mean().round(1))
 print('SD %.2f st; p5-p95 range %.1f st'%(st.std(),np.percentile(st,95)-np.percentile(st,5)))
