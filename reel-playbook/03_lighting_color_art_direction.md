@@ -203,7 +203,7 @@ What sells the miniature [O]:
 3. **Prop drift.** The mug changes shape: a squat chipped cylinder at 64.5 s, a taller glossy smooth mug with no chip in hand at 66.5 s.
 4. **Keyboard geometry.** Key rows are irregular, with key sizes that do not follow any real layout (`c0_keyboard_hands.png`). At 0.3 s the left hand rests flat beside the keys rather than on them.
 5. **Physics and geometry.** At 99–100 s the crack lines run *across the chair's spindles* as if painted onto the chair as well as the wall (f_100.0), a classic texture-projection error.
-6. **Opening shot quality.** Shot 1 (0–0.62 s) is visibly softer and smeary, like an upscaled frame.
+6. **Upscale smear in the wides.** In shot 1 (0–0.62 s, `c0_keyboard_hands.png`) and in the 34–37 s wide, the micro-detail is smudged into painterly, oil-paint-like patches, even though the edge-sharpness metric is normal (Laplacian p99 = 14). [I] That points to an AI upscaler or frame-interpolation pass, not to optical softness.
 7. **Banding and posterisation** in the dark red gradients (40–45 s), a typical result of 8-bit compression on a heavily pushed grade.
 8. **Text: the clean exception.** All UI text, including the C-like code at 15 and 19–20 s (fast-inverse-square-root and "claude.hold(gamma(1 - …" jokes), is crisp and correctly spelled. [I] The text was designed in a vector tool and composited or tracked onto the screen plates, not generated.
 
@@ -527,7 +527,7 @@ Run this on every still before animating, and again on every generated clip. Ass
 | 14 | **Lighting incoherence** | Key flips sides between cuts with no motivation; shadows disagree with the window | Mark the window or practical position on a floor plan for each set. Shadows in each shot must point away from it. Allow cheats only on CUs, and only up to 45°. |
 | 15 | **Banding in pushed grades** | Stepped gradients in the red, blue or green states | Export a test at final bitrate and inspect dark gradients on a phone at full brightness. Add grain before encoding, and grade in 16-bit or float. |
 | 16 | **Prop continuity** | The mug changes shape or loses its chip | Keep a prop "bible still" per hero prop with its signature flaw, and check every appearance. |
-| 17 | **Upscale smear on hook shots** | The first 1–2 s softer than the rest (seen at 0–0.6 s in the reference) | The first shot gets the most QC, because it decides the scroll. Compare its sharpness metric with the median of the episode. |
+| 17 | **Upscale smear on hook shots** | Painterly, smudged micro-detail in the opening wide, where edges survive but texture turns to paint daubs (seen at 0–0.6 s in the reference) | The first shot gets the most QC, because it decides the scroll. Inspect a 200% crop of a flat textured area (wall, desk); grain must read as grain, not as brush daubs. Use upscalers without generative "detail", or upscale stills before image-to-video. |
 
 **Sign-off gate:**
 - No shot ships with a fail on #2, #3, #4, #9 or #11, which are the trust-breakers.

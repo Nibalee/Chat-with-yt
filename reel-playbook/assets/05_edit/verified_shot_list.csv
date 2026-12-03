@@ -1,0 +1,59 @@
+shot,in_s,out_s,dur_s,size,type,subject_action,camera,vo,cut_motivation
+1,0.000,0.625,0.62,WS,WIDE,"Man at desk 3/4 from behind, typing; head enters frame as camera drifts",drift R,Claude Fable,"cold open, VO starts on frame 0"
+2,0.625,2.292,1.67,CU,UI,Model picker: 'Fable 9 New' over 'Fable 8 ✓'; cursor selects Fable 9 (~1.25s); menu closes,slow push,9 just came out. So,on word: '9' (0.66s)
+3,2.292,4.708,2.42,MCU,CHAR,"Profile at monitor, faint smile, starts typing ~3.8s",static,"you decide to challenge it. You type,",on sentence: 'So you decide'
+4,4.708,7.875,3.17,CU,UI,Composer types 'i want to stop time. make it.' → sent → 'Thinking 06:43',static,I want to stop time. Make it. It thinks for about,on quoted speech: 'I want…' (4.80)
+5,7.875,9.417,1.54,MCU,CHAR,Sips from mug by window (waiting beat),static,20 minutes. Then,on phrase: 'about 20 minutes'
+6,9.417,16.417,7.00,UI,UI,'Thinking 18:48' → 'You will need:' list; items fade in at 11.25/12.25/13.25 on 'Arduino'/'wires'/'glass'; scroll/pan to code at 15.0,pan/scroll,"it gives you a shopping list. An Arduino, two wires, and a glass of tap water. It writes the code for you. You don't",on sentence: 'Then it gives you'
+7,16.417,18.792,2.38,CU,CHAR,Front CU reading screen; rubs eye/waves hand; eyes close,static,understand a line of it. You don't believe any,reaction: 'You don't understand'
+8,18.792,21.708,2.92,UI,UI,Code + 'Should I make it?' → types 'yes' → sends,pan R,of this. But it's so sure. And you have an,mid-sentence ('any | of this'): the screen answers his disbelief
+9,21.708,23.333,1.62,ECU,OBJ,Drawer handle → tilt up to Arduino; hand grabs board; 2-frame morph at 23.25,tilt up,"old Arduino in the drawer, so",on noun: 'Arduino' (21.90)
+10,23.333,23.875,0.54,ECU,OBJ,"Board lifted fast out of frame, empty desk",static,you build,on action (lift) / 'build it'
+11,23.875,26.000,2.12,ECU,OBJ,Glass of water next to board; hand drops two wires in,static,it. It takes 10 minutes. Then,on action exit (empty frame)
+12,26.000,27.333,1.33,UI,UI,"'Ready when you are.' fades in, Start button appears",static,a start button appears.,on phrase: 'a start button'
+13,27.333,28.667,1.33,CU,CHAR,"Eyes open, sceptical smirk / eye roll",static,"Yeah, right.","on reaction word: 'Yeah, right'"
+14,28.667,30.958,2.29,CU,UI,"Push-in on Start; cursor arrives 30.3, clicks 30.9",push-in,You click it. No hesitation.,on sentence: 'You click it'
+15,30.958,32.750,1.79,ECU,OBJ,Blue spark at wire tips → violent boil,static,The water in the glass boils instantly.,on action (click lands) before 'The water'
+16,32.750,32.917,0.17,CU,CHAR,"4-frame CU, slight smile",static,,on sentence end 'instantly.' (reaction)
+17,32.917,34.083,1.17,CU,CHAR,"Axial punch-in to tighter CU; smile drains, face goes 'heavy'",slow push,,axial jump cut (emphasis in silence)
+18,34.083,40.167,6.08,WS,WIDE,Frozen at desk; grade ramps to red 36.6s and to black 40.0s inside the shot,static (locked),You turn to the glass. Your face goes heavy. You can't move. Everything turns red and very dark.,on pause before 'You turn to the glass'
+19,40.167,45.500,5.33,ECU,CHAR,"Red-graded eye, barely moving; very slow push",slow push,Then you notice your thoughts are slowing down. And this one might not see. Everything,from black on 'Then you notice' (40.32)
+20,45.500,45.917,0.42,FX,FX,Crash zoom-out / morph: eye → face → wide; grade snaps red→normal (10 frames),crash zoom-out,,on phrase: 'Everything comes back' (45.46)
+21,45.917,48.250,2.33,WS,WIDE,"Body jolts (fast motion), slumps onto desk, lifts head",static,comes back at once. Command stopped.,end of transition
+22,48.250,49.500,1.25,CU,UI,'Command stopped. Out of credits.'; 'Add credits' pops in ~48.9,static,Out of credits. Thank,"on phrase: 'Out of credits' (48.32, +0.07s); 'Command stopped' was heard 1s earlier over #21"
+23,49.500,50.417,0.92,CU,CHAR,"Exhale of relief, eyes closed→open",static,God you,on phrase: 'Thank God'
+24,50.417,51.917,1.50,CU,UI,Cursor drifts toward 'Add credits' while VO says 'you should stop here',static,should stop here.,on contradiction (ironic)
+25,51.917,54.833,2.92,CU,UI,Tighter: clicks Add credits → 'Credits added' → types 'I need more control',push,You ask for more control. It,"on action (click), before 'You ask'"
+26,54.833,61.125,6.29,UI,UI,"'Time control': TIME dial + 'Exclude user' checkbox; pans to checkbox, ticks it at 58.0; pans back; nudges dial",pan R then L,gives you a dial and one checkbox exclude user. You turn the dial a little slowly.,on sentence: 'It gives you a dial'
+27,61.125,63.333,2.21,CU,CHAR,"3/4 CU, head turns up, eyes search the room (sensing light)",slight arc,The light goes a shade redder. That's,on sentence: 'The light goes…'
+28,63.333,64.375,1.04,MS,WIDE,"At desk by window, looks up and around",static,all. You pick,on 'That's all.'
+29,64.375,65.792,1.42,ECU,OBJ,Mug on desk; hand grabs and lifts it out (65.0–65.5),static,up your mug. It's heavier,on sentence: 'You pick up your mug'
+30,65.792,67.083,1.29,MCU,CHAR,"Holds mug in both hands, weighing it",static,than before. You,on word: 'heavier'
+31,67.083,68.667,1.58,MS,CHAR,"Profile, arm out holding mug over bed",static,hold it out over the bed and,on word: 'hold'
+32,68.667,70.250,1.58,ECU,OBJ,"Hand opens (69.6), mug drops",static,you let go.,on phrase: 'and you let go'
+33,70.250,72.792,2.54,MCU,OBJ,Mug sinks slowly in front of torso (slow motion),static/slight tilt,It falls slowly like it's sinking through honey.,on sentence: 'It falls slowly'
+34,72.792,74.750,1.96,CU,CHAR,"Low angle, mouth opens in awe, then smile; mug foreground",static,This is crazy.,on sentence: 'This is crazy'
+35,74.750,76.583,1.83,ECU,OBJ,"Mug lands softly on blanket, no bounce",static,It works. It really works.,on sentence: 'It works'
+36,76.583,77.375,0.79,UI,UI,"Time control panel, cursor on dial",static,So,on sentence end: 'It really works.'
+37,77.375,79.833,2.46,CU,UI,"Punch-in: dial turned toward 'slow', arc fills",static,you turn the dial a bit more. The room,axial punch-in on 'the dial a bit more'
+38,79.833,82.000,2.17,WS,WIDE,At desk; room darkens and reddens in-shot,static,goes darker red and silent.,on phrase: 'The room goes darker red'
+39,82.000,83.833,1.83,CU,CHAR,"Red-orange face, bokeh window, eyes on something off-screen",static,A fly is hanging,on silence after 'silent.'
+40,83.833,84.958,1.12,MS,OBJ,"Fly frozen mid-air, his blurred face behind, Arduino foreground",static,over your desk.,on noun: 'fly' (0.8s late)
+41,84.958,86.500,1.54,ECU,OBJ,"Macro fly, wings barely moving",static,Its wings barely moving.,on sentence: 'Its wings'
+42,86.500,88.875,2.38,WS,WIDE,"Side: stands up, rises off the floor (feet leave ~88.7)",static,You stand up. You drift up.,on sentence: 'You stand up'
+43,88.875,89.625,0.75,ECU,OBJ,Shoes floating up above the floorboards,static,Gravity has,"on action (feet leave floor), 0.5s before 'Gravity'"
+44,89.625,92.125,2.50,WS,WIDE,Room: he floats up to the ceiling; chair rolls back below,static (locked),no time to catch up. Below,"mid-sentence ('Gravity has | no time'), on action (rise)"
+45,92.125,95.958,3.83,ECU,CHAR,"Upside-down face against ceiling, eye looks down",static,"you, your chair is still rolling back. It should have stopped by now.",on phrase: 'your chair'
+46,95.958,98.708,2.75,MS,OBJ,Chair rolls slowly to the wall,slight track,It rolls across the room into the wall.,on sentence: 'It rolls across'
+47,98.708,101.458,2.75,MS,OBJ,Chair meets wall; wall cracks and bursts in slow motion,static,And the wall starts to break like it was hit by a car.,on sentence: 'And the wall…' (cracks lead VO by 1s)
+48,101.458,102.292,0.83,ECU,CHAR,Upside-down face (reaction),static,You pushed,on sentence: 'You pushed it'
+49,102.292,104.583,2.29,MS,OBJ,"Low: chair seat, his body rising behind (flashback of standing up)",slight track,it when you stood up. To you a little,on phrase: 'when you stood up'
+50,104.583,108.292,3.71,WS,OBJ,"Wall explodes, chair blasts through, debris shafts, slow motion",static,push. To the room a thousand kilometers an hour. Through,on word: 'push.' (104.74): the little push becomes an explosion
+51,108.292,110.875,2.58,CU,OBJ,Wall crack opens; Megan revealed eating a sandwich (109.4),slow push,the cracks you see the kitchen and,on sentence: 'Through the cracks' (+0.01s)
+52,110.875,114.917,4.04,WS,WIDE,Kitchen: chair bursts through wall; truck right to Megan seated at table,truck R,Megan. She's standing right where it's going.,on word: 'Megan' (picture first)
+53,114.917,116.958,2.04,ECU,CHAR,"Upside-down face, realisation; blinks",static,You realize you don't have time to,on sentence: 'You realize'
+54,116.958,117.917,0.96,WS,WIDE,"On ceiling, curls up to push",static,reach her.,on word: 'her.' (end of sentence)
+55,117.917,120.542,2.62,MS,CHAR,"Low: legs push off ceiling, ceiling cracks and breaks",static,You push yourself off the ceiling. It breaks under,on sentence: 'You push yourself'
+56,120.542,123.292,2.75,WS,WIDE,"Dives toward the desk, arm outstretched, debris falling",static,your legs. You reach for the mouse.,on sentence end 'legs.'
+57,123.292,125.708,2.42,ECU,OBJ,"Hand reaches and grips mouse, 'Fable 9 ↑' send button behind; fades to black 125.4–125.7",static,,on silence after 'mouse.' (VO ends 122.5)
+58,125.708,128.940,3.23,TITLE,TITLE,Black → 'FABLE 9 / EPISODE 1 / ELIOT ROOM' fades in 126.0–127.0 on dark red cracked texture; hold,static,,dip to black
