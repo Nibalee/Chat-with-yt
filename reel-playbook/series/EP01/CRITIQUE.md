@@ -297,3 +297,123 @@ Re-run the Trial Reels as H1-restaged / H5 / H6-reworded (Test 2).
 1. **"Then Dot's radio gets louder. / It's coming from your hallway."** (L82–L83). It's the real turn, built from one diegetic sound planted at 0 s and 27 s, quiet and unexplained. Don't add a word to it, and don't let the mix make it bigger.
 2. **The paywall as the engine: "Free folds: none left." → "Put it back in the box." → "You buy Pleat Plus."** (L47–L53, S22–S27), plus Pleat's polite "neat :)" voice. This is the series' original satire, and it scales to all eight episodes. With M1 and M4 it also becomes the mechanism of the climax and the cliffhanger.
 3. **The material-equals-premise look: felt that folds, blueprint blue as folded space, Dot's room staying warm until the blue crosses the crease** (bible §5.4, S51). It's the one thing a generic AI style can't swap out, and it's the reason this can build an audience once the skeleton is its own. Guard the W-grade rule and the red-on-blue silhouette in every fix above.
+
+---
+
+## Re-review (v07)
+
+Reviewed 2026-12-03: `REVISION_NOTES.md`, `script.txt` v07 (including the final line fix "Its one button says Plus."), `shot_list.md` (§0 bake-off, §1, the cards for S19–S29 and S45–S52, §4, §5), `ui_spec.md` §4, `edit_notes.md` §1 and §6, `publish_kit.md` §1–3, `hook_variants.md`, `budget.md` totals, and `SERIES_BIBLE.md` §3. I checked the notes' claims against the files, not against the notes. I re-ran the linter: every check passes (59 sentences, 293 words, mean 4.97, longest 10, 37.3% under 5 words, 0 "?", 0 banned strings).
+
+### Verdict: PUBLISHABLE WITH FIXES
+
+This is a different and better episode. The trace is broken at the level of mechanism, not just wording: the paywall now holds you hostage, paying makes it worse, and you escape by unclipping. That one change teaches every rule the ending needs, gives the second purchase a real motive ("You've paid for a month."), and turns the cliffhanger into a choice.
+
+**One MAJOR issue is new and two are carried over in part:**
+1. The final gesture contradicts the purchase gesture (R1).
+2. The bible's W3 rule now contradicts the episode (R2).
+3. The ending dilemma still leans toward "just unclip it" (this is part of R1).
+
+All three are fixed on paper in under an hour. Do the script-line items (R1, R3 and R4) **before the VO session**, because recording is the first irreversible spend.
+
+### 1. Fresh cold read (VO only, read once)
+
+| Lines | What I thought as a stranger | Fault? |
+|---|---|---|
+| L16–L19 | A gadget that folds; the chair joke. | Clear. |
+| L21–L23 "It starts at the bottom. / The bottom is from two Christmases ago." | Laughed. It's specific and native to the chair. | Clear. |
+| L31–L36 "It isn't yours." / radio "since 1982" | Whose, then? Probably the neighbour's. That's an intrigue loop, not a confusion. | Good. |
+| L40–L53 | Folded in a duvet; "The word doesn't get out." | Clear. The subject problem is gone. |
+| L56–L58 "Free folds: none left. / It doesn't open. / It waits." | Dark and funny: the paywall as hostage-taker. | Clear. |
+| **L60 "Its one button says Plus."** | **Snagged.** After two "It" lines about the duvet, "Its one button" reads as *the duvet's* button (duvet covers really do have buttons). It also contradicts the device: Pleat has no button, and the UI says "squeeze for pleat+". | **Script** (R3) |
+| L61–L65 | Paying makes it fold again. A great reversal. | Clear. |
+| L67 "You find the clip." | A small snag: she was just squeezing it, so she doesn't need to find it. | Script (R4) |
+| L70–L79 | The spring-back throws you; "Including you."; your fingertips touch both walls; "You've paid for a month." | Clear. The motive lands. |
+| L82–L96 | The radio wall, a page, more, a hallway, "The chair gets a room of its own.", touch nothing. | Clear and lovely. |
+| L100–L115 | Still growing (I already know why); Pleat far off; the radio from my hallway; the rule; a thin wall; Dot; "the width of her armchair"; "She won't even say stop." | Clear. **The stakes are now felt**, because they're tied to what I felt in the duvet. |
+| L117–L119 "You put your hand on Pleat." | I know unclipping springs everything back. **But I saw that throw *me* onto the floor as a pratfall, so my first instinct is "unclip it, she'll be fine."** | Script + shot (R1) |
+
+**Muted (picture and UI only, from the shot list):** Acts 1–3 and most of Act 4 now read. The chain S13 warm seam → S43 warm leak → S44 `borrowed: next door :)` → S45 silhouette at the LED → S46–S48 works on paper. **The last shot does not read muted.** S52 shows fingers *pressing the jaws*, which is the same gesture that *bought* Plus in S23. A muted viewer can't tell whether she's unclipping or buying more (R1). This is also untested: the 3-stranger muted gate (`edit_notes.md` §6) is the right test. Run it.
+
+### 2. Status of the original BLOCKER and MAJOR items
+
+| Item | Status | Evidence |
+|---|---|---|
+| **B1** trace of the reference | **FIXED** | Checked against `shot_list.md` §5 and the script. The NEW sticker, typed request, timer, dial/wheel, "stand back", "a shade X-er", object drop, "turn it more", "should have stopped", "Through the cracks you see" and the dark diagonal title are all gone. The paywall mechanism is inverted (not re-worded). The four kept devices are the allowed ones. Two honesty notes: (a) §5 row 23 describes the reference's ending as "a silent hand, short of it", but 01 §1b says the hand **closes on the mouse**, so v07's "hand on Pleat, starts to press, fade" is *closer* to the reference's staging than v06 was. It's acceptable as the allowed device because the on-screen dilemma is new, but correct the row. (b) S20 is still an inside-the-effect face ECU under the self-enacting line at 40–44 s, the reference's image class at the reference's timecode. It's allowed, but see MINOR R7 for a free improvement. |
+| **M1** cause and stakes unsaid | **FIXED** | "Pleat Plus has no limits. / It starts folding again." (L64–L65, S24–S25) at 51.6 s. L100's growth is now dramatic irony. "She won't even say stop." (L115) pays off L52–L53. |
+| **M2** climax geography | **FIXED** | The script header geography block, S34–S36 (Pleat rides the folded edge), S41, S45 (silhouette with the LED by her head), S46 (jaws bulging behind the headrest). Dot's room plate (S47) comes after her reveal. There is one route. |
+| **M3** wish unplanted, purchase unmotivated | **FIXED** | L75 and S30 (knuckles on the radio wall and the radiator, overhead) rhyme with S39. The first purchase is forced; the wall clip is sunk cost plus a known escape hatch. That's the strongest motive in the episode. |
+| **M4** cliffhanger with an obvious answer | **PARTIAL** | The dilemma now exists and both rules are planted (S27 physically, S29 and S52 as text). But (a) the spring-back cost was shown as a pratfall on *you*, so unclipping reads as the safe answer, and (b) S52's *press* gesture is the S23 *buy* gesture. → R1. |
+| **M5** unboxing hook | **FIXED** (with a MINOR) | Frame 0 is the chair mountain (S01); there is no box until 64.7 s. But S01 holds for **2.64 s**, breaking the playbook's own rule 10 (first cut ≤ 0.7 s). → R6. |
+| **M6** Act 4 fails muted | **FIXED on paper** | S13, S43, S44, S45, S46. It passes only if the §6 muted test passes, and the S52 ambiguity (R1) is the remaining hole. |
+| **M7** 7.2 s dark eye hold | **FIXED** | S18 (2.19 s, B3), S19 (2.52 s, N0 with blue seams), S20 (4.54 s, B3). |
+| **M8** "It doesn't get out" | **FIXED** | L53 "The word doesn't get out." |
+| **M9** unconfirmed Omni | **FIXED** | `shot_list.md` §0 bake-off: native 9:16, first/last-frame and S16 body-in-duvet are pass/fail items, with an explicit move to Kling on failure. S34, S43, S47 and S50 are comp-primary. The budget is down to ≈1,700 s of generation and ≈$625. |
+| **M10** publish promises | **FIXED** | The caption line is "Pleat 2 can fold anything. Read the lid."; the cadence line is honest; the YouTube title is fixed; the pinned comment has no emoji. |
+
+### 3. New problems the revision introduced
+
+**R1 (MAJOR). The ending's gesture contradicts the purchase gesture, and the dilemma leans "unclip".** In S23 the jaws are *pressed* to buy Plus, and nothing releases. In S52 the jaws are *pressed* to unclip. Sound-on, "You squeeze it." already taught "squeeze = buy". Muted, S52 looks like she's buying more. And a sharp commenter will say: "she squeezed it in the duvet and it didn't let go." Meanwhile S26 established the *real* unclip gesture, a grip and a **tug**. Separately, the only spring-back we've seen was played for a laugh (gown over her head), so most viewers will vote "unclip". Fix both in one shot:
+- **S52 MO (replace):** "her felt fingers close round the peg and start to **pull**, exactly the S26 grip; the creased wallpaper stretches a few millimetres toward her; the jaws hold." NEG: "the peg coming free, jaws opening".
+- **S52 comp:** add a **0.6 s insert after the tip text has been up for 1.2 s**, reusing the S46 plate (W grade): the bulge behind Dot's headrest **jerks toward the wall with the pull, and her sleeping head nods with it**. Then cut back to the hand and fade. This adds about 0.6 s, which R5's trims cover.
+- Muted, this says: unclipping yanks *her*. Sound-on, it reframes "Everything springs back at once. / Including you." as a threat to an 81-year-old pressed against the clip. Now neither answer is safe, and the pinned comment is a real argument.
+- Update `publish_kit.md` §3 "Why this is a real argument" to cite the insert, not just S27.
+
+**R2 (MAJOR, documentation). The bible's W3 now contradicts the episode.** `SERIES_BIBLE.md` §3 still says an unfinished fold "springs open all at once if the folds run out", with "EP01 45 s … the duvet springs open" in the "shown first" column. v07 shows the opposite (L56–L58: it waits). The bible states that it wins over episode files, so whoever reads it next will re-introduce the old mechanic, and EP07 ("Card Declined") is built on it. Replace the W3 row with:
+> `| W3 | Folds are metered: 3 on the free tier, unlimited with Pleat+. **Finished folds stay folded.** **If the folds run out, an unfinished fold pauses and waits for payment** ("paused / squeeze for pleat+"). **If Pleat is unclipped, or a paid subscription lapses, an unfinished fold springs open all at once.** | EP01 44–61 s | The duvet waits at "0 of 3"; you pay and it folds again; you tug Pleat off and the spring-back throws you off the bed. |`
+
+That keeps EP07 working: a declined card is a *lapse*, not a run-out. In the same edit, fix §3's continuity line, which still says "the orphan yellow sock (yours has a pair, and Dot is wearing it)". After "It isn't yours.", it's *Dot's* sock in your laundry, and she's wearing its pair (as line 272 already says).
+
+**R3 (MINOR, but do it before the VO session). L60 "Its one button says Plus."** It has the antecedent problem (it reads as the duvet's button), and Pleat has no button. Replace L60–L61 with:
+> `VO: Pleat suggests Plus.`
+> `VO: You squeeze.`
+
+Sound-only listeners still learn that the squeeze buys Plus (L64 confirms it 1.5 s later). The line is drier, which suits the satire.
+
+**R4 (MINOR, before the VO session). L67–L68 "You find the clip. / You pull it off."** She was just squeezing it. → `VO: So you pull it off.` This saves about 1.2 s and sets up the S52 tug in R1.
+
+**R5 (MINOR). 2:04.9 is at the ceiling of the 100–125 s band, and Act 2 is 35% (43.4 s) while the title promise, "More Room", gets 16% (19.4 s).** Act 2 is eventful and earns more time than v1's duvet. The risk is a *mini-ending* at 1:00–1:02 ("Including you." is a natural button), so viewers leave before the wall at 1:10. Trims, to about 2:00:
+- R4 (−1.2 s).
+- S20 4.54 → 3.6 s (−0.9).
+- S17 3.44 → 3.0 s (−0.4).
+- S39 4.91 → 4.1 s (−0.8).
+- S13 trimmed to the VO tail (−0.5).
+
+Keep the 1.6 s "Put it back in the box." pause and S22's stillness: they're jokes. This nets about −3.2 s after R1's +0.6 s. To carry viewers past the mini-ending, let the S28 heap shot hold the radio murmur *through* "Including you." (it's already louder in S30), so Dot's loop is audibly open at the moment the act resolves.
+
+**R6 (MINOR). S01 holds 2.64 s against your own rule 10** (first cut ≤ 0.7 s). The gag image is right, but a 2.6 s static wide at frame 0 is slow on TikTok. → Cut at about 1.1 s, on the sock landing, to an ECU of the tiny peg in her hand (a crop of the same plate costs nothing), and land "fold anything" on the peg. Then S02.
+
+**R7 (MINOR, a free originality gain). S20** is still the inside-the-effect face ECU under the self-enacting line, at the reference's timecode. → Play "You say stop." on the fringe ECU (1.6 s), then **cut out** to the bundle on the bed from across the room (N0, Dot's radio murmuring) for "The word doesn't get out." The muffled line plays over a room that can't hear it, which is the self-enacting idea made visible, and it breaks the image rhyme.
+
+**R8 (trivial).**
+- The script's S40 UI says `room +11 m² :)`; `ui_spec.md` says `room +11 m²`. Pick the spec's version; the ":)" cap is 7.
+- Correct `shot_list.md` §5 row 23 as noted under B1.
+
+**Checked and not a problem:**
+- **Why didn't she unclip first?** The display offered one way out, and it costs £4.99. That *is* the satire.
+- **The fold count is consistent:** laundry 1, duvet 2, duvet 3 → "0 of 3"; Plus → the 4th crease.
+- **W8 holds:** `borrowed: next door :)` says where the space came from, not who lives there.
+- **"Radio wall" is a good choice:** it makes the viewer complicit (dramatic irony), and she has a known escape hatch, so the risk is rational.
+- **"Her flat is the width of her armchair."** is a better line than the cut antithesis.
+
+### 4. Re-scores
+
+| # | Test | v06 | **v07** | Why |
+|---|---|---|---|---|
+| 1 | Cold read (incl. muted) | 6 | **8** | Two small snags (L60, L67). The muted ending is ambiguous until R1 is done. |
+| 2 | Hook | 5 | **7** | Gag at frame 0. The test set is H1R/H5/H6R. The first shot is too long (R6). |
+| 3 | Logic | 5 | **7** | The inverted paywall is coherent. It loses points for squeeze = buy vs squeeze = unclip (R1) and the stale bible W3 (R2). |
+| 4 | Emotion & stakes | 5 | **7** | Dot is planted (sock, 1982), the danger is felt ("She won't even say stop."), and the purchase motive is strong. The dilemma still leans "unclip" (R1). |
+| 5 | Comedy | 7 | **8** | New hits: "two Christmases ago", "It waits.", "You've paid for a month.", "The chair gets a room of its own.", "Including you." Lost: "This time, you stand back by the door." (a fair trade). |
+| 6 | Slop hunt | 7 | **8** | The anaphoric triple is broken, the antithesis is cut, and prompts are fixed (no grain, no "satisfying", non-liminal hallway, Dot's own objects). Only L60 reads as a writerly contortion. |
+| 7 | Originality | 3 | **7** | The mechanism is inverted and the beat map is honest. What remains is the macro-shape (wish → wonder → the neighbour pays → hand at the device), which the bible's format promise repeats for 8 episodes. Vary the episode-ending action and who pays from EP03. |
+| 8 | Producibility | 6 | **7** | Comp-primary transforms, a gated bake-off, fewer hand shots. New risks: S26 (fingers gripping under cloth; the "pops off by itself" fallback loses her agency) and S27/S28 (a thrown body). Both fallbacks are credible. |
+| 9 | Publish kit | 5 | **8** | The caption, cadence, YouTube title and cover are fixed. The pinned comment's argument becomes honest once R1 lands. |
+
+### Must-fix before VO and generation spend
+
+1. **R1 (MAJOR):** S52 becomes a *tug*, not a press, plus a 0.6 s Dot insert where her headrest bulge jerks with the pull. Update the publish kit's argument.
+2. **R2 (MAJOR, documentation):** replace bible W3 with the row above, and fix the sock continuity line.
+3. **R3:** L60–L61 → "Pleat suggests Plus." / "You squeeze."
+4. **R4:** L67–L68 → "So you pull it off."
+
+R5–R8 can be done in the edit. After items 1–4, run the 3-stranger muted test. If question 5 ("What happens if she unclips it?") passes for 2 of 3 viewers, this episode is ready to produce.
