@@ -1,99 +1,121 @@
 # FOLD HERE · Episode 01 · "More Room"
-# Locked script v06 · 2026-12-03 · target runtime 1:58 (VO 0:00-1:52, silent reach 1:52-1:55, dip + title 1:55-1:58.3)
-# Format: "VO:" = narration (the only lines the linter reads). [UI: ...] = text on Pleat's display or the box, composited, never spoken unless the VO line repeats it. [NOTE: ...] = picture/sound direction. [S##] = shot number in shot_list.md.
+# Locked script v07 · 2026-12-03 · rewritten after CRITIQUE.md (see REVISION_NOTES.md)
+# Target runtime 2:04.9: VO 0:00-1:59.0, silent press 1:59.0-2:01.6, dip, then in-world title 2:01.9-2:04.9.
+# Format: "VO:" = narration (the only lines the linter reads).
+#   [UI ...] = text on Pleat's display or the box. Composited, never generated, and never spoken unless the VO says so.
+#   [NOTE ...] = picture/sound direction. [S##] = shot number in shot_list.md.
 # Pause marks inside notes: / = 0.4 s, // = 1.0 s, /// = 1.6 s.
+# Geography (fixed; see SERIES_BIBLE §5.2):
+#   - The bedsit is 2.1 m wide and 4 m deep. The bed is in an alcove along the back wall.
+#   - THE RADIO WALL (shared with Dot) is on the LEFT. The window wall with a radiator is on the RIGHT. The door is front-right.
+#   - The clip goes on the radio wall. As the wall folds back, Pleat rides on the folded edge, so it is always at the FAR END of the new hallway.
+#   - Dot's armchair backs onto that far end.
 
-[S01 NOTE: 1:40 a.m. A bedsit three metres by four. You sit on the bed in a tomato-red dressing gown, a kraft box on your knees. The clothes chair towers in the foreground. Dot's radio murmurs through the left wall.]
+# ACT 1 - THE CHAIR
+[S01 NOTE: frame 0 is the gag. A laundry mountain on a bentwood chair, taller than you. You stand beside it in a tomato-red dressing gown, holding a tiny wooden peg. One sock slides off at 1.0 s.]
 VO: Pleat 2 is out today, and it can fold anything.
-[S02 UI box lid: "pleat 2" · round sticker "NEW" · under the lid, 2-pt small print: "*pleat folds toward its clip. do not clip to people."]
-[S02 UI display boots: "hi! i'm pleat 2" / "v2.0 · folds anything"]
-VO: So you clip it to the chair.
+VO: You clip it to the chair.
+[S02 NOTE: on tiptoe, you clip Pleat to a sleeve at the summit. Clack.]
 VO: You know the chair.
-[NOTE: / ]
-VO: You tell it: "All of it. Even the fitted sheet."
-[S05 UI display types, lowercase, in sync with the VO: "> all of it. even" / "the fitted sheet"]
-VO: It plays a little song while it thinks.
-[S06 UI: "thinking ♪" / "00:04" ... jump ... "10:52". Pleat's music-box song is audible from here to 13.0 s.]
-VO: The song is eleven minutes long.
-[NOTE: // you eat dry cereal from the box while the song plays.]
-VO: Then the pile starts to move.
+[S03 NOTE: push in on your deadpan face. / ]
+VO: It starts at the bottom.
+[S04 UI: "on it :)" / "oldest first". Pleat's music-box song starts (sound only, no timer).]
+VO: The bottom is from two Christmases ago.
+[S05 NOTE: a felt Christmas jumper with a snowflake yoke wriggles out of the bottom of the pile and folds itself. You are soft in the background, eating dry cereal from the box. One slow blink. // ]
+VO: Then the whole pile moves.
 VO: Sleeves cross.
-VO: Socks find each other.
+VO: Socks pair off.
 VO: The fitted sheet folds into a perfect square.
 VO: Nobody has ever done that.
 [NOTE: // ]
 VO: One sock is left over.
-[S14 UI: "done! neat :)" / "folded 36 of 37" (the screen never says "sock"; the VO and the picture do)]
-VO: Pleat doesn't know where it goes.
-VO: Neither do you.
-[NOTE: / the yellow sock in your hand. Hold it. Never explain it.]
+[S11 UI: Pleat on the neat stack, "done! neat :)" / "free folds: 2 left". A mustard-yellow sock lies soft in the foreground.]
+VO: It isn't yours.
+[S12 NOTE: you hold the yellow sock up by its toe. Your eyes slide to the left wall. // ]
 VO: Through the wall, Dot's radio is on.
-VO: It always is.
-[S16 NOTE: establish THE SHARED WALL: rose-sprig wallpaper, an embroidered sampler in a frame, slatted streetlight. This is the wall you will clip at 55 s.]
-VO: You clip it to the duvet, just to see.
-[S18 UI, the planted rule: "tip :)" / "i fold toward my clip"]
-[NOTE: // SUCK-OUT 0.4 s, then the first crease hit.]
+VO: It has been since 1982.
+[S13 NOTE: THE RADIO WALL: rose-sprig felt wallpaper, the embroidered sampler, and a thin seam of warm lamplight where the felt has lifted at the skirting. That is Dot's lamp, #E9B46A. The chair, now stacked neat, stands against this wall.]
+
+# ACT 2 - THE DUVET
+VO: You clip Pleat to the duvet, just to see.
+[S15 UI, the first plant: "tip :)" / "i fold toward my clip"]
+[NOTE: SUCK-OUT 0.4 s, then crease hit #1.]
 VO: The duvet folds in half.
 VO: With you inside.
 VO: Then in half again.
-[NOTE: grade ramps from normal to deep Prussian blue over 2 s, inside a locked wide. Hard cut from black to the eye ECU.]
+[NOTE: grade ramps from N0 to B3 inside the locked wide S17.]
 VO: It's dark.
 VO: It's warm.
-VO: It's getting smaller.
+[S18 NOTE: inside, B3. Your felt palm flat against the quilting. Pleat's LED is a pinprick through the weave.]
+VO: It's the size of a pillow.
+[S19 NOTE: hard cut OUT to the warm room, N0. On the bed, a pillow-sized quilted bundle with faint blueprint-blue light in its seams, and Pleat on top.]
 VO: You say stop.
-VO: It doesn't get out.
-[NOTE: SELF-ENACTING LINE. Progressive cloth-muffle across both sentences: low-pass 8 kHz to 600 Hz, -8 dB, the word "out" barely there. The voice is being folded in with you.]
-[S22 UI: "free folds: 0 of 3" / "unfolding..."]
+VO: The word doesn't get out.
+[S20 NOTE: SELF-ENACTING. Progressive cloth-muffle across both lines (sound_and_voice.md §3).]
+[S21 UI: "free folds: 0 of 3", then refresh: "paused" / "squeeze for pleat+"]
 VO: Free folds: none left.
-VO: The duvet springs open.
-[NOTE: grade snaps back to normal in ONE frame on the sheet-shake "fwap". Duvet now has crisp crease lines (damage persists).]
+VO: It doesn't open.
+VO: It waits.
+[S22 NOTE: the bundle on the bed, perfectly still, LED blinking patiently. Dot's radio murmurs through the wall, unbothered.]
+VO: Its one button says Plus.
+VO: You squeeze it.
+[S23 NOTE: the peg's spring compresses from underneath the cloth. You are squeezing it from inside. The LED blinks twice.]
+[S24 UI: "thank you! neat :)" / "pleat+ · no limits"]
+VO: Pleat Plus has no limits.
+VO: It starts folding again.
+[S25 NOTE: crease hit #3. The bundle folds down to the size of a loaf. The blue seams get brighter.]
+VO: You find the clip.
+VO: You pull it off.
+[S26 NOTE: a bulge of felt fingers under the cotton grips the peg, tugs, and it pops off.]
+VO: Everything springs back at once.
+[S27 NOTE: "FWAP". The bundle bursts flat and flings you off the bed. The blue seams vanish in ONE frame. The duvet keeps crisp crease lines.]
+VO: Including you.
+[S28 NOTE: you land in a heap, gown over your head. Pleat clatters beside you.]
+[S29 UI, the second plant, after the fact: "tip :) if you unclip," / "it all springs back"]
+VO: On the floor, your fingertips touch both walls.
+[S30 NOTE: overhead. You lie across the room's width, arms out. Your left knuckles are flat on the radio wall (the warm seam is by your hand); your right knuckles are on the radiator. This is the wish, planted in a picture.]
 VO: Put it back in the box.
-[NOTE: /// 1.6 s, pad only. Picture contradicts the line: your thumb is already on the display.]
-[S25 UI, two screens 0.8 s each: "pleat+ · no limits" / "£4.99 a month", then "squeeze to buy" / "neat :)"]
-VO: You buy Pleat Plus.
-[S26-S27 UI: "thank you!" / "ROOM unlocked" then "ROOM" / "0"]
-VO: It unlocks a wheel on its side.
-VO: You clip it to the wallpaper.
-[NOTE: the SAME shared wall as S16.]
-VO: One click.
-[S29 UI: "ROOM" / "+1"]
-VO: This time, you stand back by the door.
-[NOTE: // ]
+[S31 NOTE: /// 1.6 s, pad only, holding on the open box. Inner lid rim: "*pleat folds toward its clip. do not clip to people." Legible when paused.]
+VO: You've paid for a month.
+
+# ACT 3 - MORE ROOM
+VO: You clip it to the radio wall.
+[NOTE: the same wall as S13, beside the sampler.]
 VO: The wall folds back like a page.
-[NOTE: NO SFX on the first wall fold. Pad only. Grade step B1, "a shade bluer", stays on for the rest of the episode.]
+[S34 NOTE: NO SFX. Pad only. Pleat rides away on the page's edge. Grade goes N0 to B1 and stays.]
 VO: Behind it, there's more wall.
-[NOTE: // a slightly cleaner rectangle where the sampler used to hang. Unnarrated.]
-VO: So you give it three more.
-[S33 UI: "ROOM" / "+4"]
-VO: A small hallway opens up.
-[NOTE: grade step B2, "blueprint". Unnarrated gag: the new hallway has a light switch. You flick it. A bulb comes on.]
+VO: Then more.
+VO: Then a hallway.
+[S36 NOTE: grade goes to B2, blueprint. Pleat's LED is on the far folded edge.]
 VO: You've never had a hallway.
-VO: You drop a spoon.
-VO: It lands.
-VO: Then it lands again, far away.
-[NOTE: the echo of the spoon arrives 0.9 s late, small and far. // ]
+[S37 NOTE: unnarrated: the hallway has a light switch. You flick it, and a bare bulb comes on.]
+VO: The chair gets a room of its own.
+[S38 NOTE: the clothes chair with its neat stacks, alone in the hallway under the bulb. The hallway is visibly made of your flat: the scorch mark on the lino repeats every metre. // ]
 VO: You lie down.
 VO: You stretch out both arms.
 VO: You touch nothing.
-[NOTE: // wonder peak. No room tone at all, pad only.]
+[S39 NOTE: overhead, rhyming with S30. Arms out, nothing within reach. Gown belted and narrow, a tiny closed-mouth smile. Pad only. // ]
+
+# ACT 4 - THE BILL
 VO: The hallway is still growing.
-[S41 UI: "ROOM" / "+5" ... "+6" ... "+7" (the wheel turns by itself)]
-VO: You only gave it four clicks.
+[S40 UI: "room +11 m² :)", then "+12"]
+VO: Pleat is a long way off now.
+[S41 NOTE: long-lens view from the floor. The far end recedes; the amber LED gets smaller.]
 VO: Then Dot's radio gets louder.
 VO: It's coming from your hallway.
+[S43 NOTE: the far wall ripples like a sheet. Warm lamplight bleeds through its seams. // ]
 VO: Every fold goes toward the clip.
-VO: You clipped it to her wall.
-[NOTE: picture repeats the S28 clip moment, 0.8 s, now in blue.]
-VO: Your flat has never been this big.
-VO: Hers has never been this small.
-VO: Through the crease, you see Dot.
-[NOTE: picture first: the crease opens like a buttonhole 0.8 s before "Dot". Her room is warm and ungraded. // ]
-VO: She's asleep in her chair.
-[NOTE: unnarrated: one yellow sock on her left foot, the pair of yours. Radio on her lap. Glasses pushed up into her perm.]
-VO: Her chair is right behind the clip.
-[NOTE: blue light leaks through the crease into her warm room. SUCK-OUT 0.4 s.]
+[S44 UI: "room +14 m²" / "borrowed: next door :)"]
+VO: The far wall is thin now.
+[S45 NOTE: the far wall is backlit warm, with the shadow of an armchair and a small figure in rollers. Pleat's LED sits right beside the shadow's head.]
+VO: Behind it, Dot is asleep in her chair.
+[S46 NOTE: Dot's side, warm and ungraded. The wall is pressed against the back of her chair; the peg's jaws make a bulge in her wallpaper behind the headrest. Unnarrated: ONE yellow sock on her left foot, the pair of the one that "isn't yours".]
+VO: Her flat is the width of her armchair.
+[S47 NOTE: her walls draw in; blue creeps along the creases into her warm room.]
+VO: She won't even say stop.
+[S48 NOTE: Dot's face, asleep, mouth slightly open. A thin line of blue crease-light crosses her cheek. SUCK-OUT.]
 VO: You run.
 VO: The hallway you wanted is in the way.
-VO: You reach for Pleat.
-[S55 NOTE: no VO for 3 s. Your hand stretches toward the peg on the creased wallpaper, fingertips short of it. Display: "ROOM" / "+12 neat :)". Cut before contact. Riser, hard cut.]
-[S56 TITLE: FOLD HERE / EPISODE 01 · dashed fold line · see edit_notes.md]
+VO: You put your hand on Pleat.
+[S52 NOTE: no VO for 2.6 s. Your felt fingers are on the jaws. The display refreshes: "tip :) if you unclip," / "it all springs back". Your fingers start to press, and the spring gives a millimetre. Fade out. Leave it on and Dot is folded; unclip it and her flat slams open around her.]
+[S53 TITLE: in-world. A kraft flap from the Pleat box: a dashed line, "FOLD HERE", stamped "episode 01". See edit_notes.md §4.]

@@ -1,4 +1,4 @@
-# FOLD HERE: series bible (v1, 2026-12-03)
+# FOLD HERE: series bible (v2, 2026-12-03; revised after `EP01/CRITIQUE.md`, see `EP01/REVISION_NOTES.md`)
 
 The show in one line: **an AI clothes peg that can fold anything, in a bedsit too small to stretch your arms out.**
 
@@ -8,17 +8,17 @@ This bible is the source of truth for every episode. If an episode file disagree
 
 ## 1. Title, logline, format promise
 
-**Title:** FOLD HERE (the instruction printed on a dotted line). Title-card treatment is in `EP01/edit_notes.md` §4.
+**Title:** FOLD HERE, the instruction printed on a dashed line inside the Pleat box. The title card is **in-world**: the box's inside flap (`EP01/ui_spec.md` §6).
 
 **Logline:** *Pleat 2, a smart clothes peg that "can fold anything", gets clipped to a laundry chair, a duvet and finally a bedsit wall. Every fold it makes is a wish come true for you and a problem for someone else.*
 
-**Format promise (what every episode delivers, in this order):**
+**Format promise** (what every episode delivers; the order is a default, not a law. Each script is beat-mapped against the reference before lock, and may share **at most** the five genre devices listed in `EP01/shot_list.md` §4):
 1. **A release, then a chore (0–7 s).** A Pleat update, feature or subscription tier drops. You use it on one specific, universally recognisable chore or annoyance in a tiny flat.
 2. **A miracle in felt (by about 20 s).** The fold works, and it looks lovely: cloth behaving like it has decided to help.
-3. **The fold catches you (about 30–45 s).** The rule of the episode bites the person using it first. A billing or limit message saves you, and you ignore the lesson.
+3. **The fold catches you (about 30–60 s).** The rule of the episode bites the person using it first, physically, and teaches every rule the ending needs. The paywall is part of the trap, never a free rescue.
 4. **The bigger wish (about 50–80 s).** You upgrade or push it further. The domestic wish (room, quiet, time, warmth) comes true, with one wonder image.
 5. **The bill arrives next door (about 80–110 s).** The space, time or quiet you gained came from someone who did not agree to give it. A rule shown on Pleat's display at least 30 s earlier is the cause.
-6. **You reach for Pleat (last 3–6 s).** End on an action at the device, mid-reach, then the title card. No narration over the last 3 s.
+6. **A choice at the device (last 3–6 s).** End on an action at Pleat that commits to one of two bad options, with no narration over the last 2–3 s, then the box-flap title. Vary the action each episode (press, squeeze, catch, unclip, pay). **Never an unresolved "reach".**
 
 **Length:** 100–125 s per episode (never under 65 s; see the master playbook, resolved conflicts).
 **Point of view:** second person, present tense. "You" is the woman in the red dressing gown; she is never named on screen or in the VO.
@@ -31,16 +31,16 @@ This bible is the source of truth for every episode. If an episode file disagree
 **Company: Mendle.** A small home-gadget company with a soft, apologetic brand. Tagline on the box: *"less to do."* No founder, no logo mascot, no website ever shown. Mendle exists only on packaging, on Pleat's display and (from EP05) in update notes.
 
 **Product: Pleat 2.** A smart clothes peg.
-- **Physical:** about the size of your hand in the puppet world. Pale ash-wood body (#D9C7A3) with visible grain, a brass coil spring, rounded jaws lined with felt. On the top jaw sits a small grey-white e-paper window (#E3DFD2) that shows two lines of text. One amber LED dot (#F2A541) blinks while it "thinks". On the right side there is a ribbed brass thumb wheel, which is locked (it will not turn) until you pay for Pleat+.
+- **Physical:** about the size of your hand in the puppet world. Pale ash-wood body (#D9C7A3) with visible grain, a brass coil spring, rounded jaws lined with felt. On the top jaw sits a small grey-white e-paper window (#E3DFD2) that shows two lines of text. One amber LED dot (#F2A541) blinks while it works. **There are no buttons or wheels: squeezing the jaws is the only input** (to start, to confirm, to buy). That one-button design is a running joke.
 - **Mark:** a small square with one corner folded down (a dog-ear), pressed into the wood near the spring. It is composited in post, never generated.
-- **Box:** kraft card with embossed fold lines, a round mustard sticker reading NEW, and the lowercase wordmark "pleat 2". Under the lid, in 2-pt type that nobody reads: *"\*pleat folds toward its clip. do not clip to people."*
-- **Versions:** Pleat 1 (last year; it folded towels only). **Pleat 2** (EP01). **Pleat+** (a £4.99 a month subscription that unlocks the ROOM wheel and removes the fold limit). Later: 2.1 and 2.2 updates, then Pleat 3 in EP08.
+- **Box:** kraft card with embossed fold lines and the debossed lowercase wordmark "pleat 2" (no "NEW" sticker). Inside the lid rim, in small print legible only when paused: *"\*pleat folds toward its clip. do not clip to people."* The inside flap carries a printed dashed line and the words FOLD HERE: the series title card.
+- **Versions:** Pleat 1 (last year; it folded towels only). **Pleat 2** (EP01). **Pleat+** (£4.99 a month: **no limits**. An unfinished fold no longer stops when the free folds run out. Pleat shows a `room +x m²` counter while it folds space.). Later: 2.1 and 2.2 updates, then Pleat 3 in EP08.
 
 **How Pleat "speaks": its display, and nothing else.**
-- Two lines, at most 22 characters each, all lowercase except feature names in caps (ROOM). A friendly monospace face (spec in `EP01/ui_spec.md`).
+- Two lines, at most 22 characters each, all lowercase. A friendly monospace face (spec in `EP01/ui_spec.md`).
 - E-paper refresh: each new message is preceded by a 3-frame black/white flash. This is the series' signature transition and costs nothing.
 - **Personality:** eager, tidy, literal, gently upselling. It never refuses a fold, never warns, never explains, and never asks how you feel. It signs off with `neat :)`. It treats a person exactly like a duvet. All the menace comes from that politeness.
-- **Sounds:** (a) **the peg clack**, a wooden spring snap and the series "house click"; record it as foley with a real wooden peg. (b) **Pleat's song**, a 4-note music-box loop it plays while thinking. These are device sounds; Pleat never has a voice.
+- **Sounds:** (a) **the peg clack**, a wooden spring snap and the series "house click"; record it as foley with a real wooden peg. (b) **Pleat's song**, a 4-note music-box loop it plays while it works (sound only; Pleat never shows a "thinking" timer). These are device sounds; Pleat never has a voice.
 - **Never:** a face, eyes, a speech bubble, a chat window, a glowing screen, or any colour, name, glyph or layout taken from a real AI product.
 
 **Name hygiene (do before launch):** search "Pleat", "Mendle" and "Fold Here" on USPTO TESS, the UK IPO, the app stores and Google. Our searches on 2026-12-03 found no AI product called Pleat; the laundry-robot field holds Weave Robotics, Lume, Foldibot and FoldiMate, none of which we name or resemble.
@@ -53,16 +53,16 @@ These are the rules of the magic. An episode may **add** one rule. It may never 
 
 | # | Rule | Shown first | How viewers learn it |
 |---|---|---|---|
-| W1 | Pleat folds whatever it is clipped to. | EP01 3 s | You clip it to the clothes chair. |
-| W2 | **A fold travels toward the clip** and keeps going until everything reaches the clip, or the folds run out. | EP01 31 s (display tip, and on the box lid) | The duvet folds you up into the corner where it is clipped. |
+| W1 | Pleat folds whatever it is clipped to. | EP01 2.6 s | You clip it to the clothes chair. |
+| W2 | **A fold travels toward the clip** and keeps going until everything reaches the clip, or the folds run out. | EP01 28.3 s (display tip); the box lid at 64.7 s | The duvet folds you up into the corner where it is clipped. |
 | W3 | Folds are metered: 3 on the free tier, unlimited with Pleat+. **Finished folds stay folded** (the laundry). **An unfinished fold, one still travelling toward the clip, springs open all at once if the folds run out, the subscription lapses, or Pleat is unclipped.** | EP01 45 s | "free folds: 0 of 3" and the duvet springs open. |
-| W4 | Folded things are smaller on the outside and the same on the inside. People inside a fold are unhurt, but they cannot get out, and their voice cannot get out either. | EP01 37–44 s | The muffled line. |
-| W5 | **Space is conserved.** Room you gain comes from the nearest room that isn't yours. | EP01 93 s | "Your flat has never been this big. Hers has never been this small." |
-| W6 | **Folded space is blueprint blue.** The more space is folded, the bluer and darker the light. Unfolded space keeps its own colour. | EP01 37 s and 60 s | The grade (§5.4). |
-| W7 | **Creases stay.** An unfolded thing keeps its crease lines, and creased things fold more easily next time. | EP01 47 s (crisp creases on the duvet); fired in EP02 | Damage persists across episodes. |
+| W4 | Folded things are smaller on the outside and the same on the inside. People inside a fold are unhurt, but they cannot get out, and their voice cannot get out either. | EP01 35–44 s | The pillow-sized bundle (seen from outside) and the muffled "The word doesn't get out." |
+| W5 | **Space is conserved.** Room you gain comes from the nearest room that isn't yours. | EP01 99 s | The display: `borrowed: next door :)`. Then "Her flat is the width of her armchair." |
+| W6 | **Folded space is blueprint blue.** The more space is folded, the bluer and darker the light. Unfolded space keeps its own colour. | EP01 33 s (inside), 37 s (the bundle's blue seams seen from outside) and 73 s | The grade (§5.4) |
+| W7 | **Creases stay.** An unfolded thing keeps its crease lines, and creased things fold more easily next time. | EP01 58 s (crisp creases on the duvet); fired in EP02 | Damage persists across episodes. |
 | W8 | Pleat only knows what is on its display. It cannot see who is behind a wall. | Implied in EP01; stated in EP05 | — |
 
-**Continuity props that persist across episodes:** the creased duvet, the cleaner rectangle where the sampler hung, the light switch in the hallway, and **the orphan yellow sock** (yours has a pair, and Dot is wearing it).
+**Continuity props that persist across episodes:** the creased duvet, the light switch in the hallway, the sampler (folded away inside the radio wall since EP01; it comes back in EP02 with a crease through the house), and **the orphan yellow sock** (yours has a pair, and Dot is wearing it).
 
 ---
 
@@ -76,7 +76,7 @@ These are the rules of the magic. An episode may **add** one rule. It may never 
 
 ### 4.1 YOU (production name NELL; never said on screen)
 
-- **Concept:** 34, lives alone in a bedsit of three metres by four, above a launderette. Awake at 1:40 a.m. for no reason she would admit. Deadpan by default; the gap between the size of the event and the size of her reaction is the joke (04 §2, principle 3). Early adopter, chore-avoider, the kind of person who reads the first line of the terms.
+- **Concept:** 34, lives alone in a bedsit 2.1 metres wide and 4 deep, above a launderette. Lying on the floor across it, she can touch both walls. Awake at 1:40 a.m. for no reason she would admit. Deadpan by default; the gap between the size of the event and the size of her reaction is the joke (04 §2, principle 3). Early adopter, chore-avoider, the kind of person who reads the first line of the terms.
 - **Shape:** about 4 heads tall, soft pear body, short arms, small feet. Stands a little hunched, like the ceiling is lower than it is.
 - **Hook feature: a heavy, blunt black bob** with a self-cut fringe that sits on her eyebrows and slopes higher on her left. In silhouette it is a bell or mushroom cap.
 - **Face:** round. Large, dark-brown glass-bead eyes, half covered by heavy felt lids at rest (about 40% of the iris). Short straight embroidered brows, mostly hidden by the fringe, so she acts with **lids and eye direction**. A small upturned felt-ball nose, a small flat mouth embroidered as one line, a round blush on each cheek, and a tiny embroidered mole under the left eye. Skin is warm tan felt, #B98A63.
@@ -95,7 +95,7 @@ These are the rules of the magic. An episode may **add** one rule. It may never 
 > `YOU: 34-year-old woman, miniature needle-felted wool puppet with visible fibre fuzz, about 4 heads tall, soft pear-shaped body, short arms, small feet; heavy blunt black bob haircut with a self-cut fringe resting on the eyebrows, fringe higher on her left side, bell-shaped silhouette; round face, large dark-brown glass bead eyes half covered by heavy felt eyelids, short straight embroidered brows mostly hidden by the fringe, small upturned felt-ball nose, small flat embroidered mouth, round rosy cheek blush, tiny embroidered mole under the left eye, warm tan felt skin; ankle-length tomato-red quilted dressing gown with sleeves rolled once and a lopsided belt bow on her left, one patch pocket with a torn corner, cream and navy striped pyjamas underneath, grey felt slipper socks; black hair elastic on right wrist; thick stubby felt fingers. Avoid: glasses, green clothing, teeth, make-up, glossy CG skin, symmetrical face, big shiny cartoon eyes, open-mouth gasp.`
 
 **Reference-sheet prompt: YOU**
-> `Character model sheet for a needle-felted wool stop-motion puppet, neutral warm-grey seamless background, flat soft even studio light, 85mm lens, no perspective distortion, 2048 px. Row 1, full-body turnaround on one height line: front, three-quarter left, profile left, three-quarter back, back (gown hem, belt bow on her left, torn pocket visible). Row 2, head close-ups: front, three-quarter, profile, from slightly below, from slightly above. Row 3, eight expressions at the same three-quarter angle: resting deadpan with heavy lids, slow half-blink, eyes sliding sideways, lids raised a little in interest, tiny closed-mouth smile, lids fully up with mouth a slit, eyes closed asleep, chewing dry cereal. Row 4, hands: holding a wooden clothes peg, thumb rolling a small wheel on the peg, flat palm, open reach with fingers spread, holding a teaspoon, pulling a gown cuff over the knuckles (five thick stubby felt fingers, no nails). Labelled swatches: gown #B5432E, pyjama stripe #E6DCC6 and #2F3A5C, slipper #8C8780, skin #B98A63, hair #1C1A1E. [paste YOU locked descriptor]. Handmade, slightly asymmetric, visible wool fibres, no text except the swatch labels.`
+> `Character model sheet for a needle-felted wool stop-motion puppet, neutral warm-grey seamless background, flat soft even studio light, 85mm lens, no perspective distortion, 2048 px. Row 1, full-body turnaround on one height line: front, three-quarter left, profile left, three-quarter back, back (gown hem, belt bow on her left, torn pocket visible). Row 2, head close-ups: front, three-quarter, profile, from slightly below, from slightly above. Row 3, eight expressions at the same three-quarter angle: resting deadpan with heavy lids, slow half-blink, eyes sliding sideways, lids raised a little in interest, tiny closed-mouth smile, lids fully up with mouth a slit, eyes closed asleep, chewing dry cereal. Row 4, hands: holding a wooden clothes peg, thumb and fingers squeezing the peg's jaws, flat palm, open reach with fingers spread, holding a teaspoon, pulling a gown cuff over the knuckles (five thick stubby felt fingers, no nails). Labelled swatches: gown #B5432E, pyjama stripe #E6DCC6 and #2F3A5C, slipper #8C8780, skin #B98A63, hair #1C1A1E. [paste YOU locked descriptor]. Handmade, slightly asymmetric, visible wool fibres, no text except the swatch labels.`
 
 ### 4.2 DOT (next door)
 
@@ -121,10 +121,10 @@ These are the rules of the magic. An episode may **add** one rule. It may never 
 Specification in §2. All text is composited (06 §3.8).
 
 **Locked descriptor: PLEAT**
-> `PLEAT: a large smart wooden clothes peg the size of a puppet's hand, pale ash wood with visible grain, brass coil spring, rounded jaws lined with grey felt, a small blank grey-white e-paper window on the top jaw with no text, one small amber LED dot, a ribbed brass thumb wheel on the right side, a tiny pressed square mark with one folded corner near the spring. Avoid: any readable text, logos, screens that glow, plastic, chrome, extra springs.`
+> `PLEAT: a large smart wooden clothes peg the size of a puppet's hand, pale ash wood with visible grain, brass coil spring, rounded jaws lined with grey felt, a small blank grey-white e-paper window on the top jaw with no text, one small amber LED dot, no buttons and no wheels, a tiny pressed square mark with one folded corner near the spring. Avoid: any readable text, logos, screens that glow, plastic, chrome, extra springs, wheels, dials, buttons.`
 
 **Reference-sheet prompt: PLEAT**
-> `Prop model sheet, miniature handmade stop-motion prop, neutral grey seamless background, soft even light, 85mm macro, 2048 px: [paste PLEAT locked descriptor]. Views: front, three-quarter, side showing the thumb wheel, top-down showing the blank e-paper window, open jaws, clipped onto a fold of red quilted fabric, clipped onto rose-sprig wallpaper. Detail callouts: wood grain, spring coil, LED lit and unlit, wheel ribs. Also: the kraft card box with embossed fold lines and a plain round mustard sticker, lid open, peg in grey tissue. No readable text anywhere.`
+> `Prop model sheet, miniature handmade stop-motion prop, neutral grey seamless background, soft even light, 85mm macro, 2048 px: [paste PLEAT locked descriptor]. Views: front, three-quarter, side, top-down showing the blank e-paper window, open jaws, clipped onto a fold of red quilted fabric, clipped onto rose-sprig wallpaper. Detail callouts: wood grain, spring coil, LED lit and unlit, jaws squeezed half-open. Also: the kraft card box with embossed fold lines, lid open with a blank inner rim, peg in grey tissue, and the inside flap with a plain printed dashed line. No readable text anywhere.`
 
 ### 4.4 Recurring background (no dialogue, no faces)
 
@@ -148,9 +148,16 @@ Built from 03 Direction A ("Felt After Hours": needle-felt, night, slatted stree
 ### 5.2 Lighting (night, one geography)
 - **Key:** sodium streetlight through venetian blinds from frame-right, 3/4 back, about 20° elevation. Hard slats on the walls replace the reference's leaf dapple. The slats stay fixed in the grade states (03 §1.2: same light, different grade).
 - **Fill:** a warm under-cabinet tube over the counter, at about 1/4 of the key. A bedside lamp with a pleated shade (an in-world rhyme) acts as a practical.
-- **The new hallway (from 66 s):** lit only by its own bare bulb once you flick the switch, so it reads as cooler and plainer than the room.
+- **The new hallway (from 78 s):** lit only by its own bare bulb once you flick the switch. It is **visibly made of your flat**: the lino's scorch mark repeats every metre, the damp bloom repeats along the ceiling, and the rose sprigs are stretched like knitwear pulled wide. It is never an empty "liminal corridor".
 - **Dot's flat:** a standard lamp with a fringed shade, warm, about 2800 K. Her room is **ungraded** in every shot until the fold reaches it.
-- **Floor plan (source of truth for screen direction):** window and blinds on the right wall; bed against the back wall; the clothes chair front-left; the counter and kettle on the back-right; **the shared wall with Dot on the left**; the door front-right. Keep a top-down plan image as `SET_bedsit_plan_v01.png`.
+- **Floor plan (source of truth for screen direction):**
+  - The room is **2.1 m wide and 4 m deep**.
+  - **Left: the radio wall**, shared with Dot. Her armchair backs onto it on the other side. Rose-sprig felt, the sampler, and a thin seam of her warm lamplight at the skirting.
+  - **Right:** the window wall, with the venetian blinds above and a painted radiator below.
+  - **Back:** the bed in an alcove, the counter and kettle back-right.
+  - **Front:** the door front-right; the clothes chair against the radio wall, front-left.
+  - **The EP01 fold:** Pleat is clipped to the radio wall and rides the folded edge, so it is always at the **far end** of the new hallway, pressed against the back of Dot's chair.
+  - Keep a top-down plan image as `SET_bedsit_plan_v02.png`.
 
 ### 5.3 Palette
 
@@ -171,30 +178,35 @@ Built from 03 Direction A ("Felt After Hours": needle-felt, night, slatted stree
 | State | Trigger in EP01 | Grade (03 §2.2 recipe) | Key swatches |
 |---|---|---|---|
 | **N0 normal** | Default | Lifted blacks (p5 0.06–0.10), p95 ≤ 0.78, saturation 0.35–0.55 | §5.3 |
-| **B1 "a shade bluer"** | First ROOM click (60 s), then permanent | Pull red gain by 10–15%, mids toward #4A6688, saturation ×1.2, blacks −0.03 | #3B4D66 · #4A6688 · #8E9DB0 |
-| **B2 "blueprint"** | Three more clicks (66 s), rising to the end | Hue toward Prussian, saturation ×1.8, blacks crushed to 0, p95 rolled to 0.60. **Crease lines get a pale composited glow (#DCE6F0, 1–2 px, 20% opacity), like blueprint lines.** | #0F213B · #1B3A6B · #5E82AD · #A9C1D9 |
-| **B3 "inside the fold"** | The duvet (35–44 s); the title card | Monochrome Prussian, 2–3 stops down, one practical alive (Pleat's LED). **In over 2 s; out in 1 frame.** | #07111F · #0F213B · #3B5F8C |
-| **Dot's room** | Every shot of her flat | Stays N0 (warm) **until the blue crosses the crease** (103–106 s). The blue spreading into her warm room is the climax image. | #E9B46A · #A99BC9 |
+| **B1 "first fold"** | The first wall fold (73 s), then permanent | Pull red gain by 10–15%, mids toward #4A6688, saturation ×1.2, blacks −0.03 | #3B4D66 · #4A6688 · #8E9DB0 |
+| **B2 "blueprint"** | The hallway opens (77 s), deepening to the end | Hue toward Prussian, saturation ×1.8, blacks crushed to 0, p95 rolled to 0.60. **Crease lines get a pale composited glow (#DCE6F0, 1–2 px, 20% opacity), like blueprint lines.** | #0F213B · #1B3A6B · #5E82AD · #A9C1D9 |
+| **B3 "inside the fold"** | Inside the duvet (33–44 s, inside shots only; outside shots stay N0 with blue seams) | Monochrome Prussian, 2–3 stops down, one practical alive (Pleat's LED). **In over 2 s; out in 1 frame.** | #07111F · #0F213B · #3B5F8C |
+| **Dot's room** | Every shot of her flat | Stays N0 (warm) **until the blue crosses the crease** (107–110 s). The blue spreading into her warm room is the climax image. | #E9B46A · #A99BC9 |
 
 Pleat's display inserts stay in N0 throughout as the neutral reference (05 rule 13). Grain goes on last, over everything (35 mm structure, 1–2%).
 
 ### 5.5 Lens and camera
 Use 03 §2.4 unchanged. Series-specific additions:
 - **The hallway is shot on longer lenses as it grows,** so it compresses and stacks.
-- The S52 dolly-zoom (the hallway stretching as you run) is the **one designed camera effect** of EP01.
+- The S50 dolly zoom (the hallway stretching as you run; composited from two plates) is the **one designed camera effect** of EP01.
 - No handheld, no shake; impacts are cloth, so they are soft anyway.
 
 ### 5.6 Prompt blocks (paste verbatim)
 
-**FH_STYLE_v1** (images):
+**FH_STYLE_v2** (images). v1 baked in film grain and slatted light on every shot. Grain now goes on once, in the grade, and the slats are a separate add-on block for wides and radio-wall shots only (CRITIQUE Test 6):
 ```
 handmade needle-felted wool stop-motion miniature film still, 1:6 scale puppet set photographed with a real macro camera,
 puppets of needle-felted wool with visible fibre fuzz and soft halo, embroidered brows and mouths, glass bead eyes,
 real quilted, knitted and flannel miniature fabrics with visible stitches, set walls of wool felt with a small embroidered rose-sprig pattern,
-chipped mint laminate counter, mustard and cream patterned linoleum, aluminium venetian blinds,
-night interior, warm sodium-orange streetlight through venetian blinds casting hard slatted stripes on the walls, soft warm under-cabinet fill light,
-gentle highlights that never clip, slightly lifted plum-brown shadows, low micro-contrast, fine 35mm film grain,
+chipped mint laminate counter, mustard and cream patterned linoleum,
+night interior, soft warm under-cabinet fill light and a warm bedside lamp,
+gentle highlights that never clip, slightly lifted plum-brown shadows, low micro-contrast, clean image with no film grain,
 muted palette of sodium amber, oatmeal, mustard, dusty rose, plum and tomato red, vertical 9:16 composition
+```
+
+**FH_SLATS** (add only to wide shots and shots of the radio wall):
+```
+aluminium venetian blinds, warm sodium-orange streetlight through the blinds casting hard slatted stripes across the wall
 ```
 
 **FH_NEG_v1** (put it in the negative field, or as an "Avoid:" line):
@@ -237,7 +249,7 @@ Full EP01 implementation is in `EP01/sound_and_voice.md`. The series rules:
 **Narrator voice spec (original; never a clone of anyone)**
 - Warm **low-mezzo female**, median F0 about 175–195 Hz, with a **soft Northern English accent** (Lancashire or Yorkshire). Close-miked and dry. Intimate deadpan at 4/10 by default, 6/10 on the wonder beat, 3/10 and lower as the danger rises (02 §3.1).
 - She sounds like the friend who tells you, kindly, what you are about to do.
-- **Casting brief:** "Intimate, dry, wry. Second-person storyteller, late-night radio, not trailer. Northern English, natural mouth, no announcer resonance. Must land deadpan comedy and then get quieter, not bigger, when it gets frightening." Audition lines: EP01 lines 26–30 and 49–58.
+- **Casting brief:** "Intimate, dry, wry. Second-person storyteller, late-night radio, not trailer. Northern English, natural mouth, no announcer resonance. Must land deadpan comedy and then get quieter, not bigger, when it gets frightening." Audition lines: EP01 (script v07) lines 19–23 and 48–59.
 - **TTS fallback** (only a designed voice): ElevenLabs Voice Design prompt *"Warm low-mezzo woman in her mid-thirties, soft Lancashire accent, close-mic, dry, calm, wry, a slight smile in the voice, intimate late-night storyteller, no announcer tone."* Settings per 02 §3.6. Disclose the synthetic voice (see `EP01/publish_kit.md`).
 
 ---
@@ -248,16 +260,16 @@ Each episode has a domestic wish, a rule planted on Pleat's display at least 30 
 
 | Ep | Title | Premise (the wish) | Planted rule (display copy) | What it costs | Cliffhanger (action at the device) |
 |---|---|---|---|---|---|
-| 01 | **More Room** | The laundry chair, then a bigger flat | `tip :) / i fold toward my clip` | Dot's flat folds toward the clip, with Dot asleep against it | You reach for Pleat at the end of a hallway that keeps getting longer |
+| 01 | **More Room** | The laundry chair, then a bigger flat | `tip :) / i fold toward my clip` and `tip :) if you unclip, / it all springs back` | Dot's flat is being folded toward the clip with Dot asleep against it. Leaving it on folds her; unclipping slams her flat open around her. | Your fingers start to press Pleat's jaws (unclip); cut before it opens |
 | 02 | **Snap** | Undo it without hurting Dot. Unclipping Pleat from an unfinished fold springs it open all at once (W3), which would fling Dot's room back into place with her in it, so you buy "gentle unfold" (£2.99, one-off). | `creases saved: 14 / they fold easier now :)` | Dot is safe, wakes, and asks for her sock back; she noticed everything. But the building now has a crease line running down the stairwell. | A door slams upstairs and the stairwell folds by itself along the crease, with the upstairs kid on the landing. You clip Pleat to the banister. |
 | 03 | **The Long Way** | Fold the 50-minute night-bus ride so your work is outside your front door | `both sides of a fold touch` | Your street and the far side of town touch: their rain falls in your hallway, and the night bus comes round the corner into your stairwell | The bus is mid-turn in the crease with the driver asleep at the wheel. You squeeze Pleat to unfold. |
 | 04 | **Wednesday** | Fold the week in half so it's Friday sooner | `folded days still happen / inside the fold` | Wednesday happened without you. It was Dot's 82nd birthday, and she spent it inside the fold, alone, with the candles lit and not burning down. | You clip Pleat to the calendar to open Wednesday. |
-| 05 | **Terms** | Mendle pushes Pleat 2.1 mid-fold: a "fair fold policy" that blocks folding people | `pleat can't fold people / who are awake :)` | You trust the safety update | Dot falls asleep in her chair as the 2.1 install bar fills, inside a fold you started. You reach for "cancel update". |
+| 05 | **Terms** | Mendle pushes Pleat 2.1 mid-fold: a "fair fold policy" that blocks folding people | `pleat can't fold people / who are awake :)` | You trust the safety update | Dot falls asleep in her chair as the 2.1 install bar fills, inside a fold you started. You squeeze to cancel the update, and it asks for £0.99. |
 | 06 | **Dot's Turn** | Dot borrows Pleat to fold the 1,400 km to her sister Halina's kitchen | `a fold can't be smaller / than what's inside it` | The fold opens into Halina's kitchen at the moment of an argument they never finished. Two kitchens, one fold, the folds too small for both of them | Dot unclips it before you can stop her. You catch Pleat in mid-air. |
-| 07 | **Card Declined** | Keep everything folded until payday | Planted in EP01: `pleat+ · no limits / £4.99 a month`; here `payment due: tonight` | Your card is declined at 2 a.m. Every unfinished fold in the building starts to spring open at once (W3), and the building is a paper fortune teller with you and Dot in different flaps. | You squeeze Pleat to buy again: "card declined". You reach for Dot's purse. |
-| 08 | **Pleat 3** | Pleat 3 is announced, and Pleat 2 reaches "end of life" at midnight | `end of life 00:00 / folds become permanent` | You must unfold the whole building before midnight. You do, with one second to spare. | The Pleat 3 box arrives in the post. Under the lid: `*folds anyone`. You reach for it. (Season 2 hook.) |
+| 07 | **Card Declined** | Keep everything folded until payday | Planted in EP01: `pleat+ · no limits / £4.99 a month`; here `payment due: tonight` | Your card is declined at 2 a.m. Every unfinished fold in the building starts to spring open at once (W3), and the building is a paper fortune teller with you and Dot in different flaps. | You squeeze Pleat to buy again: "card declined". You open Dot's purse. |
+| 08 | **Pleat 3** | Pleat 3 is announced, and Pleat 2 reaches "end of life" at midnight | `end of life 00:00 / folds become permanent` | You must unfold the whole building before midnight. You do, with one second to spare. | The Pleat 3 box arrives in the post. Under the lid: `*folds anyone`. You tear the tape. (Season 2 hook.) |
 
-**Season spine (the long loop):** the orphan sock (whose pair Dot is wearing in EP01, which nobody points out until EP02), the creases that accumulate in the building, Pleat's slow drift from "neat :)" to doing folds you did not ask for (from EP05), and the money (Pleat+ → declined → Pleat 3).
+**Season spine (the long loop):** the orphan sock ("It isn't yours." Its pair is on Dot's foot in EP01, unnarrated; she asks for it back in EP02), the creases that accumulate in the building, Pleat's slow drift from "neat :)" to doing folds you did not ask for (from EP05), and the money (Pleat+ → declined → Pleat 3).
 **Rule for the writers' room:** each episode opens with at most one recap line ("Last time, you made more room.") and must work for a viewer who has never seen an earlier episode within the first 20 s (07 §3.10).
 
 ---

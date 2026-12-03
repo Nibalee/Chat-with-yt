@@ -1,218 +1,205 @@
-# FOLD HERE · EP01: sound and voice
+# FOLD HERE · EP01: sound and voice (v2, script v07)
 
-Built on 02 §3 (narrator and pace) and §4 (music and sound design). Series identity is in `../SERIES_BIBLE.md` §6.
+Built on 02 §3 (narrator, pace) and §4 (music and sound design). Series identity is in `../SERIES_BIBLE.md` §6.
 
-**Numbers**
-- 299 words. VO runs 0.00–111.98 s, which is **160 WPM gross**; the reference is 171.
-- Articulation rate per act: about 280 WPM (Act 1 setup), 200 (duvet), 230 (aftermath), 245 (wonder), 200–190 (dread).
-- Dread is **slower and quieter**, not bigger (02 §3.2).
+**Numbers:** 292 words, VO 0.00–119.03 s, **147 WPM gross**.
+- The pace is set by this story's silent picture beats (the bundle waiting, the box, the hallway), not matched to the reference's 171.
+- Articulation rate by act: about 270 WPM (Act 1), 200 (inside the duvet), 210–225 (paywall and spring-back), 240 (wonder), 195–200 (the bill).
+- Dread gets slower and quieter, never bigger (02 §3.2).
 
 ---
 
 ## 1. Line-by-line direction (scratch-VO timing; re-conform the edit to the final read)
 
 **Notation**
-- **Temp** = narrator temperature on 02's 0–10 scale (4 = intimate deadpan).
-- **Stress** = the word(s) to hit (pitch up plus about 1.5 dB, never volume alone).
+- **Temp** = narrator temperature, 0–10 (02 §3.1).
+- **Stress** = pitch up plus about 1.5 dB.
 - **Pause** = silence after the line. `/` = 0.4 s, `//` about 1.0 s, `///` = 1.6 s.
 
-| # | Onset (s) | Line | Temp | Stress | Pause | Direction |
+| # | Onset | Line | Temp | Stress | Pause | Direction |
 |---|---|---|---|---|---|---|
-| 1 | 0.00 | Pleat 2 is out today, and it can fold anything. | 5 | **any**thing | 0.35 | Bright, faintly amused, as if reading a headline you don't trust. Starts on frame 0 with no breath. |
-| 2 | 2.45 | So you clip it to the chair. | 4 | **chair** | 0.35 | Matter-of-fact. "So" is a shrug. |
-| 3 | 4.30 | You know the chair. | 3 | **know** | `/` 0.6 | Dropped, conspiratorial, a half-smile you can hear. The first laugh. |
-| 4 | 5.94 | You tell it: "All of it. Even the fitted sheet." | 5 | **All**; **fit**ted | 0.5 | The quote is in *your* character's voice, a touch more pleading. "Even the fitted sheet" as a dare. |
-| 5 | 8.54 | It plays a little song while it thinks. | 4 | **song** | 0.35 | Light. |
-| 6 | 10.59 | The song is eleven minutes long. | 3 | e**lev**en | `//` 0.9 | Deadpan, flat, no wink. The laugh is in the pause. |
-| 7 | 13.04 | Then the pile starts to move. | 5 | **move** | 0.4 | Wonder begins: slightly slower, breathier. |
-| 8 | 14.92 | Sleeves cross. | 5 | — | 0.3 | Two even beats, a little hushed. |
-| 9 | 15.76 | Socks find each other. | 5 | **each** | 0.35 | Tender. |
-| 10 | 17.13 | The fitted sheet folds into a perfect square. | 6 | **per**fect **square** | 0.6 | The wonder peak of Act 1. Let "square" land and sit. |
-| 11 | 19.63 | Nobody has ever done that. | 4 | **No**body | `//` 0.9 | Dry, sincere, like a fact from a documentary. |
-| 12 | 21.82 | One sock is left over. | 4 | **One** | 0.35 | Back to normal pace. |
-| 13 | 23.52 | Pleat doesn't know where it goes. | 4 | **does**n't | 0.35 | Plain. |
-| 14 | 25.47 | Neither do you. | 3 | — | `//` 0.8 | Quiet, a little rueful. Don't land it as a joke. |
-| 15 | 27.06 | Through the wall, Dot's radio is on. | 4 | **Dot's** | 0.3 | Fond. Dot is introduced like weather. |
-| 16 | 28.85 | It always is. | 4 | **al**ways | 0.6 | Fond, closing the thought. |
-| 17 | 30.08 | You clip it to the duvet, just to see. | 4 | **du**vet; "just to see" thrown away | `//` 0.9 | Innocent. The gap holds the "tip" display. |
-| 18 | 32.93 | The duvet folds in half. | 4 | **half** | 0.35 | Slower (200 WPM). Report, don't react. |
-| 19 | 34.75 | With you inside. | 3 | in**side** | `/` 0.6 | Quiet and closer to the mic. |
-| 20 | 36.21 | Then in half again. | 3 | a**gain** | 0.5 | Even. |
-| 21 | 37.89 | It's dark. | 3 | — | 0.35 | Three short reports, each a little closer and lower. |
-| 22 | 38.87 | It's warm. | 3 | — | 0.35 | A hint of comfort: this is the trap. |
-| 23 | 39.85 | It's getting smaller. | 2 | **small**er | `/` 0.6 | Very quiet. |
-| 24 | 41.31 | You say stop. | 2 | **stop** | 0.3 | **Self-enacting, part 1** (see §3). |
-| 25 | 42.51 | It doesn't get out. | 2 | — | `//` 1.1 | **Self-enacting, part 2.** Delivered normally and fully: the muffle is added in post. The actor must not act "muffled". |
-| 26 | 45.23 | Free folds: none left. | 4 | **none** | 0.5 | Read it like an error message: flat, slightly brighter. |
-| 27 | 46.82 | The duvet springs open. | 4 | **springs** | 0.6 | Quick. Dry VO **after** the snap-back. |
-| 28 | 48.47 | Put it back in the box. | 3 | **back** | `///` 1.6 | The advice you give yourself and won't take. Calm, final. The longest pause. |
-| 29 | 51.72 | You buy Pleat Plus. | 4 | **buy** | 0.45 | Deadpan; the cut does the joke. |
-| 30 | 53.26 | It unlocks a wheel on its side. | 4 | **wheel** | 0.5 | Neutral. |
-| 31 | 55.25 | You clip it to the wallpaper. | 4 | **wall**paper | 0.3 | Slightly faster: you've got a plan. |
-| 32 | 56.84 | One click. | 4 | — | 0.3 | Crisp; the ratchet SFX sits right after "click". |
-| 33 | 57.62 | This time, you stand back by the door. | 4 | **This** time | `//` 0.9 | Wry; a callback to the duvet. |
-| 34 | 60.27 | The wall folds back like a page. | 5 | **page** | 0.5 | Hushed wonder. No SFX under it, so the voice must carry it. |
-| 35 | 62.48 | Behind it, there's more wall. | 3 | **more** | `//` 0.9 | The deflation. Flat as a pancake. |
-| 36 | 64.68 | So you give it three more. | 4 | **three** | 0.6 | A little greedy. |
-| 37 | 66.52 | A small hallway opens up. | 6 | **hall**way | 0.5 | Wonder, gentle. |
-| 38 | 68.27 | You've never had a hallway. | 5 | **nev**er | `/` 0.8 | Quietly delighted. |
-| 39 | 70.26 | You drop a spoon. | 5 | **spoon** | 0.3 | Playful. |
-| 40 | 71.57 | It lands. | 5 | — | 0.5 | |
-| 41 | 72.62 | Then it lands again, far away. | 6 | a**gain**; "far away" softer and slower | `//` 1.0 | The echo joke and the wonder. "Far away" with a little distance in the voice (turn the head 20° off the mic). |
-| 42 | 75.05 | You lie down. | 6 | — | 0.3 | Slow (245 → 220). |
-| 43 | 76.12 | You stretch out both arms. | 6 | **both** | 0.4 | |
-| 44 | 77.77 | You touch nothing. | 6 | **noth**ing | `//` 1.1 | The emotional peak of the wish: warm, a smile in it. The bed blooms in the pause. |
-| 45 | 79.60 | The hallway is still growing. | 4 | **still** | 0.4 | The temperature drops: same voice, less smile. |
-| 46 | 81.46 | You only gave it four clicks. | 3 | **four** | `//` 0.9 | Reasonable, confused. (The answer is on screen at 50 s: "no limits".) |
-| 47 | 84.05 | Then Dot's radio gets louder. | 3 | **loud**er | 0.4 | Slower, 200 WPM from here. |
-| 48 | 85.92 | It's coming from your hallway. | 3 | **your** | `//` 1.0 | The dread line. Quiet. |
-| 49 | 88.34 | Every fold goes toward the clip. | 3 | **clip** | 0.5 | The rule, said like a fact you always knew. Not a reveal voice. |
-| 50 | 90.58 | You clipped it to her wall. | 2 | **her** | `//` 0.9 | The turn. One stress word only. |
-| 51 | 93.17 | Your flat has never been this big. | 3 | **big** | 0.4 | Parallel lines 51/52: the same melody, so the contrast is in the words. |
-| 52 | 95.60 | Hers has never been this small. | 2 | **Hers**; **small** | `//` 1.0 | Quieter than 51. |
-| 53 | 98.39 | Through the crease, you see Dot. | 2 | **Dot** | `//` 1.2 | Picture first: "Dot" lands 0.8 s after she appears in the slit. |
-| 54 | 101.47 | She's asleep in her chair. | 2 | a**sleep** | 0.4 | Tender. Do not play danger. |
-| 55 | 103.40 | Her chair is right behind the clip. | 2 | **right** be**hind** | `//` 1.2 | The last calm line. Suck-out after it. |
-| 56 | 106.47 | You run. | 4 | — | 0.3 | Sudden, a little louder, breath before. |
-| 57 | 107.53 | The hallway you wanted is in the way. | 3 | **want**ed; **way** | 0.5 | The premise turning on itself. Even, slightly breathless. |
-| 58 | 110.69 | You reach for Pleat. | 3 | **Pleat** | — | Final. Not a cliffhanger voice: a plain statement, cut off by the music, not by the sentence. |
-
-**Lines 51–52 are the episode's thesis.** Record 6 takes of the pair together, never separately.
+| 1 | 0.00 | Pleat 2 is out today, and it can fold anything. | 5 | **any**thing | 0.3 | Bright, faintly amused, like reading a headline you don't trust. Frame 0, no breath. |
+| 2 | 2.64 | You clip it to the chair. | 4 | **chair** | 0.3 | Matter-of-fact |
+| 3 | 4.40 | You know the chair. | 3 | **know** | 0.6 | Dropped, conspiratorial; a smile you can hear. The first laugh. |
+| 4 | 6.18 | It starts at the bottom. | 4 | **bot**tom | 0.3 | Plain, like a report |
+| 5 | 7.71 | The bottom is from two Christmases ago. | 3 | **two** | `//` 0.8 | Deadpan; no wink. The laugh is in the pause. |
+| 6 | 10.50 | Then the whole pile moves. | 5 | **whole** | 0.35 | Wonder begins: slower, breathier |
+| 7 | 12.22 | Sleeves cross. | 5 | — | 0.3 | Hushed |
+| 8 | 13.14 | Socks pair off. | 5 | **pair** | 0.35 | Dry, not cute |
+| 9 | 14.36 | The fitted sheet folds into a perfect square. | 6 | **per**fect **square** | 0.6 | The Act 1 wonder peak. Let "square" sit. |
+| 10 | 17.08 | Nobody has ever done that. | 4 | **No**body | `//` 0.8 | A documentary fact |
+| 11 | 19.33 | One sock is left over. | 4 | **One** | 0.4 | Normal pace |
+| 12 | 21.19 | It isn't yours. | 3 | **is**n't | `//` 0.8 | Quiet, curious. It opens a loop, so don't close it with tone. |
+| 13 | 22.91 | Through the wall, Dot's radio is on. | 4 | **Dot's** | 0.3 | Fond. Dot is introduced like weather. |
+| 14 | 24.88 | It has been since 1982. | 4 | nineteen-eighty-**two** | 0.7 | Fond and specific. "Nineteen eighty-two". |
+| 15 | 26.81 | You clip Pleat to the duvet, just to see. | 4 | **du**vet; "just to see" thrown away | 0.8 | Innocent. The gap holds the tip. |
+| 16 | 29.73 | The duvet folds in half. | 4 | **half** | 0.35 | Report, don't react |
+| 17 | 31.70 | With you inside. | 3 | in**side** | 0.6 | Closer to the mic |
+| 18 | 33.32 | Then in half again. | 3 | a**gain** | 0.5 | Even |
+| 19 | 35.14 | It's dark. | 3 | — | 0.35 | Close and low |
+| 20 | 36.21 | It's warm. | 3 | — | 0.4 | A hint of comfort (the trap) |
+| 21 | 37.33 | It's the size of a pillow. | 3 | **pil**low | 0.6 | Plain and a little absurd. We're outside now; the picture gets the laugh. |
+| 22 | 39.85 | You say stop. | 2 | **stop** | 0.3 | **Self-enacting, part 1** (§3) |
+| 23 | 41.17 | The word doesn't get out. | 2 | **word** | `//` 1.1 | **Self-enacting, part 2.** Read clean; the muffle is added in post. |
+| 24 | 44.39 | Free folds: none left. | 4 | **none** | 0.5 | Like an error message: flat, a touch brighter |
+| 25 | 46.08 | It doesn't open. | 3 | **does**n't | 0.35 | Small, factual |
+| 26 | 47.35 | It waits. | 3 | — | 0.6 | Deadpan. The longest held breath of Act 2. |
+| 27 | 48.60 | Its one button says Plus. | 5 | **Plus** | 0.35 | Helpful, like a manual |
+| 28 | 50.14 | You squeeze it. | 4 | **squeeze** | 0.5 | Resigned |
+| 29 | 51.56 | Pleat Plus has no limits. | 5 | **no** limits | 0.4 | Read it as the ad copy it is, a little bright. That is the joke. |
+| 30 | 53.41 | It starts folding again. | 3 | a**gain** | 0.35 | Flat; the bright tone drops away at once |
+| 31 | 55.03 | You find the clip. | 4 | **clip** | 0.25 | Quicker, physical |
+| 32 | 56.54 | You pull it off. | 4 | **off** | 0.4 | Quicker |
+| 33 | 58.20 | Everything springs back at once. | 4 | **once** | 0.3 | Fast, on the "fwap" |
+| 34 | 60.05 | Including you. | 3 | — | `//` 0.9 | Dry button. Under-play it. |
+| 35 | 61.60 | On the floor, your fingertips touch both walls. | 4 | **both** | 0.8 | Plain, with a little ache. The wish, said as a measurement. |
+| 36 | 64.66 | Put it back in the box. | 3 | **back** | `///` 1.6 | Advice you give yourself and won't take. Calm and final. |
+| 37 | 67.98 | You've paid for a month. | 4 | **month** | 0.8 | Sunk-cost logic, delivered as if it were reasonable |
+| 38 | 70.23 | You clip it to the radio wall. | 4 | **ra**dio | 0.9 | Slightly faster; a plan |
+| 39 | 72.81 | The wall folds back like a page. | 5 | **page** | 0.5 | Hushed wonder. No SFX under it, so the voice carries it. |
+| 40 | 75.18 | Behind it, there's more wall. | 3 | **more** | 0.6 | Deflation |
+| 41 | 77.23 | Then more. | 4 | — | 0.4 | Quicker |
+| 42 | 78.28 | Then a hallway. | 6 | **hall**way | 0.5 | Wonder, gentle |
+| 43 | 79.65 | You've never had a hallway. | 5 | **nev**er | 0.7 | Quietly delighted |
+| 44 | 81.72 | The chair gets a room of its own. | 5 | **own** | 0.8 | Fond; the hook pays off |
+| 45 | 84.64 | You lie down. | 6 | — | 0.3 | Slower |
+| 46 | 85.81 | You stretch out both arms. | 6 | **both** | 0.4 | An echo of line 35's stress, on purpose |
+| 47 | 87.58 | You touch nothing. | 6 | **noth**ing | `//` 1.1 | The warmest line in the episode. The bed blooms in the pause. |
+| 48 | 89.55 | The hallway is still growing. | 4 | **still** | 0.4 | Same voice, less smile. We know why. |
+| 49 | 91.57 | Pleat is a long way off now. | 3 | **long** | 0.8 | Slow, a little distance in the voice (turn 20° off the mic) |
+| 50 | 94.59 | Then Dot's radio gets louder. | 3 | **loud**er | 0.4 | **Protected line.** Quiet. Don't make it bigger. |
+| 51 | 96.61 | It's coming from your hallway. | 3 | **your** | `//` 1.0 | **Protected line.** The chill, kept small. |
+| 52 | 99.23 | Every fold goes toward the clip. | 3 | **clip** | 0.5 | A fact you always knew. Not a reveal voice. |
+| 53 | 101.65 | The far wall is thin now. | 2 | **thin** | 0.4 | Quiet |
+| 54 | 103.97 | Behind it, Dot is asleep in her chair. | 2 | a**sleep** | 0.6 | Tender. "Behind it" echoes line 40 by design. |
+| 55 | 107.15 | Her flat is the width of her armchair. | 2 | **width** | 0.5 | Flat. No poetic lift. |
+| 56 | 110.24 | She won't even say stop. | 2 | **stop** | `//` 1.1 | The line that recalls the duvet. Same pitch shape as line 22's "stop". |
+| 57 | 112.99 | You run. | 4 | — | 0.3 | Sudden; breath before |
+| 58 | 113.95 | The hallway you wanted is in the way. | 3 | **want**ed; **way** | 0.6 | Even, slightly breathless |
+| 59 | 117.07 | You put your hand on Pleat. | 2 | **hand** | — | Very quiet, plain. Not a cliffhanger voice. |
 
 ---
 
 ## 2. Narrator spec and recording
 
-- **Voice:** original warm low-mezzo female, soft Northern English, F0 about 175–195 Hz. Casting brief and TTS fallback are in the bible §6.
+- **Voice:** an original warm low-mezzo female, soft Northern English, F0 about 175–195 Hz. Casting brief and TTS fallback are in the bible §6.
 - **Human read (preferred):**
-  - Treated closet, dynamic or LDC mic at 15–20 cm, recorded about −18 dBFS average.
-  - **Read the whole script top to bottom 3 times, then pickups per line.** The dread arc needs continuity of energy; don't stitch it from cold single lines.
-  - Session time about 1.5 h.
-- **TTS fallback (ElevenLabs Voice Design, 02 §3.6):**
-  - Render **per sentence**, Stability "Natural", Style 0–10.
-  - Generate 4–6 takes per line and pick by the stress column above.
-  - Build every pause in the editor, never with SSML breaks.
-  - Use v3 audio tags only for `[whispers]` on lines 21–25.
-  - **Disclose the synthetic voice** (`publish_kit.md` §6).
-- **Never:** clone any real person's voice, use announcer warmth, upspeak, or apply vocal fry for "cool".
+  - Treated closet, mic at 15–20 cm, about −18 dBFS average.
+  - Read the whole script top to bottom three times, then pickups.
+  - Record lines 22/56 ("stop") in the same session so the pitch shapes rhyme.
+- **TTS fallback:** ElevenLabs Voice Design (designed, never cloned).
+  - Render per sentence, Stability "Natural", Style 0–10.
+  - Build pauses in the editor.
+  - Disclose it (`publish_kit.md` §6).
 
 ---
 
-## 3. The self-enacting line (lines 24–25)
+## 3. The self-enacting line (lines 22–23)
 
-- "You say stop. It doesn't get out." The narrator is inside the fold with you; the voice is folded in.
-- **Read:** delivered clean (temp 2), same distance as the surrounding lines.
-- **Processing** (automate on the VO clip, not the bus):
+"You say stop. / The word doesn't get out." The narrator is inside the fold with you, so the voice is folded in too. **"The word"** gives the line an explicit subject (M8), and captions read correctly.
 
 | Time | Low-pass | Gain | Extra |
 |---|---|---|---|
-| 41.31 ("You") | 8 kHz | 0 dB | Dry |
-| 42.0 ("stop") | 3 kHz | −2 dB | Add 10 ms of "duvet room" (convolution IR recorded under a real duvet, 15% wet) |
-| 42.51 ("It doesn't") | 1.5 kHz | −4 dB | IR 30% |
-| 43.6 ("get out") | 600 Hz | −8 dB | IR 45%. "Out" barely survives. |
-| 44.23 (end) | hold | hold | Tail is cut by the S22 refresh tick; the hard sound edge is the point |
+| 39.85 ("You") | 8 kHz | 0 dB | Dry |
+| 40.5 ("stop") | 3 kHz | −2 dB | Duvet-room IR (recorded under a real duvet), 15% wet |
+| 41.17 ("The word") | 1.5 kHz | −4 dB | IR 30% |
+| 42.4 ("get out") | 600 Hz | −8 dB | IR 45%. "Out" barely survives. |
+| 43.29 | hold | hold | Cut by the S21 refresh tick |
 
-- Check on a phone speaker: "get out" must still be *just* intelligible, because platform captions will show it anyway.
-- This is the **only** VO treatment in the episode (02 §4.3, step 4).
+This is the only VO treatment in the episode.
 
 ---
 
-## 4. Music
+## 4. Music (commissioned; bible §6)
 
-**Bed:** commissioned, original, in F. See the bible §6.
-- **Instrumentation:** a reed-organ (harmonium) pedal F2 plus C3, sparse felt-piano in F Lydian, and bowed-glass in the blue states.
-- **Stems:** pedal, piano, glass, music-box (Pleat's song), title motif.
-- **Composer brief:** 2:00 at free tempo, with hit points from the cue sheet below.
+**Stems:** harmonium pedal on F (F2 plus C3), felt piano in F Lydian, bowed glass (blue states only), Pleat's music-box song, the title motif.
 
-| Cue | In (s) | Out (s) | What | Level (VO-to-bed in pauses) |
+| Cue | In | Out | What | VO-to-bed in pauses |
 |---|---|---|---|---|
-| M0 room | 0.00 | 13.04 | No music. Room tone, Dot's radio through the wall (−30 dB, low-passed 1.5 kHz) | n/a |
-| M1 Pleat's song | 8.54 | 13.04 | The 4-bar music-box loop (C–E–G–A, then down), slightly detuned, close-miked; it **stops mid-phrase** at 13.04 | −20 dB |
-| M2 bed A ("helpful") | 13.04 | 32.50 | Harmonium F pedal fades in over 1 s; felt-piano notes on 17.4 ("perfect"), 18.6 ("square": the **B♮ wonder note**) and 27.3 | 19 dB |
-| — suck-out | 32.50 | 32.93 | Everything −15 dB | — |
-| M3 "pressed" | 32.93 | 46.82 | Pedal only, low-passed 400 Hz, plus bowed-glass on C from 37.9. Upper voices out from 37.9. | 16 dB |
-| — snap | 46.82 | | **Hard cut** of M3 on the "fwap" | — |
-| M4 dry | 46.82 | 51.72 | Near-silent pad (pedal −30 dB). The 1.6 s pause at 50.12 is **pad only**. | 22 dB |
-| M5 bed B ("more room") | 51.72 | 79.60 | Pedal returns; the piano climbs a 4-note phrase on each click (56.9, 64.7). **60.27–62.48: no SFX, pad and glass only** (the withheld wall-fold sound). Widen the stereo at 66.52 (the hallway). Bloom on 77.77 ("nothing"): piano B♮ plus glass, +4 dB. | 15 dB |
-| M6 bed C ("cost") | 79.60 | 106.47 | Piano drops out at 79.6. Pedal plus glass, a slow crescendo of +8 dB across the cue. Dot's radio track joins the music (ducked into the bed as a diegetic layer) from 84.05; clear and dry in S48/S50 (95.6–103.4). | 12 → 9 dB |
-| — suck-out | 106.07 | 106.47 | −15 dB | — |
-| M7 riser | 106.47 | 115.00 | A bowed-glass riser plus pedal, rising a fifth; peaks at 114.6; **hard cut to silence** at 115.00, inside the fade to black | 8 dB |
-| M8 title | 115.29 | 118.29 | Series motif F–C–E–B♮ on felt piano, dry, unaccompanied; the last note rings out under the end | n/a |
+| M0 room | 0.00 | 6.18 | No music. Room tone; Dot's radio through the wall (−30 dB, low-passed 1.5 kHz). | n/a |
+| M1 Pleat's song | 6.18 | 10.50 | The music-box loop (C–E–G–A, then down), detuned, close. It stops mid-phrase at 10.50 as the pile moves. Sound only: there is no on-screen timer. | −20 dB |
+| M2 bed A | 10.50 | 29.33 | The pedal fades in over 1 s. Felt-piano notes on "perfect" (15.6) and "square" (16.2, the **B♮ wonder note**). | 19 dB |
+| — suck-out | 29.33 | 29.73 | −15 dB | |
+| M3 "pressed" | 29.73 | 44.39 | Pedal low-passed to 400 Hz, with bowed glass from 35.1. **Inside shots (S18, S20) keep only the drone. The outside shot S19 gets the room tone and radio back for 2.5 s,** and the switch between them is a hard cut. | 16 dB |
+| M4 "the wait" | 44.39 | 53.41 | Pedal only at −28 dB, room tone, the radio through the wall (still playing), and the LED tick. Comic stillness. | 20 dB |
+| M5 "no limits" | 53.41 | 58.20 | The pedal returns lower with glass. Crease hit #3 at 53.41. | 15 dB |
+| — snap | 58.20 | | **Hard cut** of everything on the "fwap" | |
+| M6 dry | 58.20 | 70.23 | Near-silent pad. The 1.6 s pause at 66.38 is pad only, holding on the box. | 22 dB |
+| M7 bed B | 70.23 | 89.55 | The pedal returns. **72.81–74.75: no SFX at all, pad and glass only (the withheld sound).** Widen the stereo at 78.28 ("Then a hallway"). Bloom at 88.23 ("nothing"): piano B♮ plus glass, +4 dB. | 15 dB |
+| M8 bed C | 89.55 | 112.99 | The piano drops out. Pedal plus glass in a slow crescendo, +8 dB. **The radio joins diegetically from 94.59** in the hallway reverb. It is **dry and close on Dot's side** (S46–S48). | 12 → 9 dB |
+| — suck-out | 112.59 | 112.99 | −15 dB | |
+| M9 riser | 112.99 | 121.63 | A glass riser plus the pedal, up a fifth. It peaks at 121.2 and **cuts hard** inside the fade. | 8 dB |
+| M10 title | 121.92 | 124.92 | Series motif F–C–E–B♮, dry felt piano | n/a |
 
-**Bed crescendo across the episode:** about +12 dB from M2 to M7 (02 §4.1: 10–15 dB). Dip after each punchline: after 10.59, 25.47, 48.47 and 62.48.
+**Overall shape:** the bed rises about 12 dB from M2 to M9. It dips after each punchline: after 7.71, 21.19, 60.05, 67.98 and 75.18.
 
 ---
 
 ## 5. SFX cue sheet
 
-Foley is recorded by us unless noted.
+Foley is our own unless noted.
 
-| Time (s) | Shot | Sound | Notes |
+| Time | Shot | Sound | Notes |
 |---|---|---|---|
-| 0.00–27 | S01–S16 | Room tone (night bedsit: fridge hum 50 Hz removed, a distant road) | Continuous until 32.5 |
-| 0.00–30 | S01–S16 | Dot's radio through the wall | Original pastiche dance-band recording (commission or record a pianist friend) |
-| 0.70 | S02 | Card lid slide | Real kraft box |
-| 1.70 | S02 | E-paper refresh tick plus 2-note boot chime | The refresh tick is a 3-frame soft "tk-tk", −22 dB |
-| 2.4–4.3 | S03 | **Peg clack ×3** (snap, snap, clip) | The **house click**: a real wooden peg, close-miked, −20 dB relative to VO |
-| 5.3 | S04 | Sock flop | Real sock on carpet |
-| 5.94–8.5 | S05 | E-paper tick per word (not per character) | |
-| 10.59–13 | S07 | Cereal crunch | Close, dry |
-| 13.04–17 | S08–S10 | Cloth rustle, wool brush, knit pat | Layer real fabric |
-| 17.13–19.6 | S11 | Elastic snap, two soft folds, a "settle" pat | The hero cloth sound; no whooshes |
-| 23.52 | S14 | 4-note "done" jingle (music box) | |
-| 30.6 | S17 | Clack (muffled by the duvet) | |
-| 31.40 | S18 | Refresh tick | |
-| 32.50–32.93 | | **Suck-out** | |
-| 32.93 | S19 | **Crease hit #1**: cloth whump (body) + sub 50→38 Hz with a 100–200 Hz harmonic + paper-crease crackle (3–8 kHz) + short slapback; stereo widens on the hit only | Fold kit step 2 |
-| 36.21 | S20 | **Crease hit #2**, heavier, more sub, no crackle | |
-| 37.89–46.82 | S21–S22 | **"Pressed" layer**: room tone recorded *under a real duvet*, low-passed, close; your breathing, slow | Fold kit step 3 |
-| 45.10 | S22 | Refresh tick; reversed sheet-shake rises from 45.6 | |
-| 46.82 | S23 | **"Fwap"**: a real sheet snapped open, dry, then hard silence | Snap back (kit step 6) |
-| 51.72 | S26 | Spring creak plus 2-note "paid" chime | |
-| 53.6 | S27 | Brass tink (pin drop) | |
-| 55.6 | S28 | Clack on the wall (drier, more wood) | |
-| 56.84 | S29 | One ratchet click | A brass watch crown or a bike gear, close |
-| 60.27–62.48 | S31 | **NOTHING** (withheld sound) | Even the room tone is cut: pad only |
-| 64.7–66.0 | S33 | Ratchet ×3 | |
-| 66.52 | S34 | Three soft crease hits rising in pitch; the **"room growing"** layer starts (room-tone reverb tail grows 0.3 → 2.5 s by 93 s) | |
-| 68.6 / 69.1 | S35 | Bakelite switch; bulb tink and hum | |
-| 70.26 | S36 | Tiny whoosh | |
-| 71.57 | S37 | Spoon **tink** (dry) | |
-| 72.47 | S38 | Spoon **tink** again: 0.9 s after the first, −12 dB, long reverb, panned slightly | This late echo is the joke |
-| 75.05 | S39 | Gown rustle on lino | |
-| 76.12–79.6 | S40 | **No room tone.** Pad and glass only | Wonder peak |
-| 79.60 | S41 | Ratchet clicks ×3, far, slowing (nobody's turning it) | |
-| 84.05 | S43 | Wall ripple: a soft flag-flutter | Radio +6 dB, in the hallway reverb |
-| 90.58 | S46 | Clack, dry and very close (memory) | |
-| 95.60 | S48 | **Reverb off.** Radio clear, close; her clock ticks | Her room sounds real; yours doesn't |
-| 98.39 | S49 | Fabric creak (buttonhole) | |
-| 101.47 | S50 | Dot's soft snore under the radio | |
-| 103.40 | S51 | Wall creak, chair legs scraping 2 cm | |
-| 106.07–106.47 | | **Suck-out** | |
-| 106.47–110.7 | S52–S53 | Slipper thumps, gown flap, your breath | |
-| 110.69–114.6 | S54–S55 | Breath (no voice), riser, LED blink tick at 113.4 | |
-| 115.00 | | Hard cut to silence | |
+| 0.00–29.3 | S01–S14 | Room tone; Dot's radio through the wall | The radio is an original dance-band pastiche (commissioned) |
+| 1.0 | S01 | Sock flop | Real sock |
+| 3.6 | S02 | **Peg clack** (house click) | A real wooden peg, −20 dB relative to VO |
+| 6.2 | S04 | Refresh tick (soft "tk-tk", 3 frames) | Every refresh, −22 dB |
+| 7.7–10.5 | S05 | Wool wriggle; cereal crunch in the background | |
+| 10.5–17 | S06–S09 | Cloth rustle, wool brush, knit pat, elastic **snag**, sheet slap | The hero cloth sound. No whooshes. |
+| 19.33 | S11 | 4-note "done" jingle | |
+| 27.5 | S14 | Muffled clack | |
+| 29.33 | | **Suck-out** | |
+| 29.73 | S16 | **Crease hit #1:** cloth whump + sub 50→38 Hz with a 100–200 Hz harmonic + paper-crease crackle + slapback; stereo widens only on the hit | Fold kit 2 |
+| 33.32 | S17 | Crease hit #2 (heavier, no crackle) | |
+| 35.1–44.4 | S18, S20 | **"Pressed" layer:** duvet-room tone, your slow breath | |
+| 37.33 | S19 | Hard cut to room tone plus radio (outside) | |
+| 44.39–47.35 | S21 | Two refresh ticks | |
+| 47.35–50.1 | S22 | The LED's soft tick every 2 s; the radio through the wall carries on | Comic stillness |
+| 50.14 | S23 | Spring creak (from beneath cloth) + 2-note "paid" chime | |
+| 53.41 | S25 | **Crease hit #3** (smaller, tighter) | |
+| 55.0–58.2 | S26 | Cloth strain; the spring **snaps** off | |
+| 58.20 | S27 | **"FWAP":** a real sheet cracked open, dry, then hard silence | The snap-back |
+| 60.05 | S28 | Body thump on floorboards; the wooden peg clatters and skids | |
+| 61.10 | S29 | Refresh | |
+| 62.6 | S30 | The radio, close through the wall by your ear | |
+| 64.66–67.98 | S31 | **Pad only** | |
+| 71.0 | S33 | Clack on the wall (drier) | |
+| 72.81–74.75 | S34 | **NOTHING** (withheld): even the room tone is cut | |
+| 77.23–79.65 | S36 | Three soft crease hits rising in pitch; the **"room growing"** layer starts (reverb tail 0.3 → 2.5 s by 107 s) | |
+| 80.0 / 80.4 | S37 | Bakelite switch; bulb hum | |
+| 84.64–89.55 | S39 | **No room tone.** Pad and glass | Wonder peak |
+| 89.55 | S40 | Partial-refresh ticks, far | |
+| 94.59 | S42 | Radio swells in the hallway reverb (+6 dB, no more) | Protected: keep it small |
+| 96.61 | S43 | Soft flag-flutter | |
+| 101.65 | S45 | The radio, muffled behind thin felt | |
+| 103.97 | S46 | **Reverb off.** Radio clear, her clock ticking, a soft snore | Her room sounds real |
+| 107.15 | S47 | Wall creak; china dogs rattling along the shelf | |
+| 112.99–117 | S49–S50 | Slipper thumps; your breath | |
+| 117.07–121.6 | S51–S52 | Breath (no voice); a hand on wood; the spring's first creak at 120.8 | |
+| 121.63 | | Hard cut to silence | |
 
 ---
 
 ## 6. Mix targets (02 §4.5)
 
-| Parameter | Target |
+- **Loudness:** −14 LUFS ±0.5, true peak ≤ −1.0 dBTP, LRA 4–7.
+- **VO-to-bed in pauses:** 19 → 16 → 15 → 9 dB.
+- **VO:** mono and dry, except §3.
+- **Bed:** carved −4 dB at 1–4 kHz, high-passed at 70 Hz except under crease hits. Never side-chain ducked.
+- **Subs:** only on crease hits #1–#3 and the S36 triple.
+- **Format:** 48 kHz / 24-bit masters, AAC 320 kbps delivery.
+- **Measure:** `ffmpeg -i EP01_master.mp4 -af ebur128=peak=true -f null -`
+
+**Muted-viewer map:** every sound-led beat now has a picture or UI carrier.
+
+| Beat | Carried muted by |
 |---|---|
-| Integrated loudness | −14 LUFS ±0.5 |
-| True peak | ≤ −1.0 dBTP (4× oversampled limiter) |
-| LRA | 4–7 LU |
-| VO-to-bed in pauses | 19 dB (Act 1) → 16 (duvet) → 15 (room) → 9 dB (cost/riser) |
-| VO | Mono, centre, dry (except §3) |
-| Bed | Carved −4 dB at 1–4 kHz and high-passed at 70 Hz, **except** under the crease hits. Never side-chain ducked. |
-| Sub events | Only 3 (crease hits #1 and #2, and the S34 triple). Each has a 100–200 Hz harmonic for phones. |
-| Masters | 48 kHz / 24-bit. Delivery AAC 320 kbps. |
-| Measure | `ffmpeg -i EP01_master.mp4 -af ebur128=peak=true -f null -` |
-
-**Muted-viewer check** (most first views are silent): the beats carried by sound, and how picture carries each one.
-- The 11-minute song: the S06 timer jump to 10:52 and the empty cereal box.
-- The echo: the S38 tiny distant glint.
-- The muffle: platform captions plus the B3 grade.
-- The silent wall fold: the B1 grade change.
-
-Each still reads without sound.
+| Pleat working | S04 "oldest first" plus the jumper |
+| Dot's radio | S13 warm seam |
+| The muffle | captions ("The word doesn't get out") plus B3 |
+| The wait | S21 "paused" |
+| The silent wall fold | B1 grade |
+| The radio turn | S43 warm light in the blue hallway, plus S44 "borrowed: next door :)" |
+| Dot's danger | S45 silhouette at the LED, plus S46 the peg bulge behind her head |
+| The dilemma | S52 tip text |

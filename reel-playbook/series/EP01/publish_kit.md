@@ -9,55 +9,84 @@ Built on 07 §3 (launch plan) and 06 §7.2 (disclosure).
 ## 1. Caption (IG Reels and TikTok)
 
 **Line 1, the hook (it shows before "more"; ≤ 8 words):**
-> Pleat 2 can fold anything. Even the chair.
+> Pleat 2 can fold anything. Read the lid.
+
+v1's "Even the chair" was wrong: Pleat folds the laundry *on* the chair. "Read the lid" sends people back to the small print on the box (S31, held still at 1:04): pause-bait and a rewatch reason.
 
 **Full caption:**
 ```
-Pleat 2 can fold anything. Even the chair.
+Pleat 2 can fold anything. Read the lid.
 FOLD HERE · Episode 01 · "More Room"
 
-Episode 02 next Friday.
+[CADENCE LINE: see below]
 
 Fictional product, fictional company. Story, design, voice and edit by [your name]; images and motion made with AI tools, then hand-composited and graded.
 
 #foldhere #animation #shortfilm #aifilm
 ```
 
-- The **"Episode 02 next Friday"** line is the only CTA. There is no CTA in the video (`edit_notes.md` §4).
-- **Alternative line 1** (for a caption test after the hook test is settled): `You know the chair.` / `The new Pleat does your laundry. Then your walls.`
-- **Never** in the caption: any real AI product or company name; "just came out! Episode 01" (the reference's pattern, 07 §6); "follow for part 2".
+**Cadence line (honest version only):**
+- **If EP02 is finished and scheduled:** `Episode 02: [weekday, date].`
+- **If not:** `Episode 02 is in production. Follow so you don't miss it.`
+- **Never promise a date the bank of finished episodes can't keep** (see §5, "Cadence").
 
-**YouTube Shorts title** (≤ 60 characters): `I clipped the new Pleat to my wall | FOLD HERE · Ep 1`
-**YouTube description:** the full caption above, plus "Fictional series. Not affiliated with any company."
+**Other caption rules**
+- **Alternative line 1** (a caption test, after the hook test is settled): `You know the chair.` / `Pleat 2 does your laundry. Then your walls.`
+- **Never** in the caption:
+  - a real AI product or company name
+  - "just came out! Episode 01" (the reference's pattern, 07 §6)
+  - "follow for part 2"
+
+**YouTube Shorts title** (≤ 60 characters; second person, clearly fiction):
+`Don't clip it to the wall | FOLD HERE ep 1 (animated short)`
+
+**YouTube description:** the full caption, plus "Fictional series. Not affiliated with any company."
 
 ---
 
 ## 2. Cover frame
 
-- **Frame:** S40, the overhead "star". The red gown spread on mustard lino in blueprint blue, arms out, touching nothing. It is the most surprising image, it shows the wish, and it holds the series silhouette (red on blue).
-  - **Not** the title card (07 §3.7).
-  - **Not** Dot. She is a reveal.
-- **Text on the cover:**
-  - A small `EP 01` label top-left, in Recursive Mono, #DCE6F0 on a 60% #0F213B chip. This is the series cover template: the same corner and font every episode.
-  - No other text.
-- **Crops:**
-  - Make the full 9:16 version.
-  - Check the IG profile grid crop. 07 says 3:4 and our edit notes use 4:5; check both in the app. The star must sit wholly inside the centred crop.
-  - Export the cover as a 1080x1920 PNG from the graded master, not a screenshot.
-- **Grid plan:** pin EP01 to the top of the profile grid once EP02 is out.
+**Default cover: S01, the chair mountain.** A laundry mountain taller than her, a tiny peg in her hand, her deadpan face.
+- It is the hook image, it is instantly relatable, and it carries no misreading risk.
+- **Not** the title card (07 §3.7). **Not** Dot (she is a reveal).
+
+**Why not v1's overhead star (now S39).**
+- A red gown spread around a body, seen top-down on a dark blue floor, can read as **a body in a pool of blood** at grid size (CRITIQUE Test 9).
+- S39 is restaged to reduce that: gown belted and narrow, a tiny closed-mouth smile, eyes open.
+- It is still a cover **only if it passes the corpse-read test**:
+  1. Show the S39 thumbnail at 200 px wide to 3 people who haven't seen the episode.
+  2. Ask: "What's happening in this picture?"
+  3. If anyone says dead, hurt, murdered or similar, S39 is out.
+- Only a pass makes S39 eligible as a cover A/B against S01, on a later episode's cover test, never on EP01's launch.
+
+**Text on the cover**
+- A small `EP 01` label top-left, in Recursive Mono, #DCE6F0 on a 60% #0F213B chip. This is the series cover template: the same corner and font every episode.
+- No other text.
+
+**Crops**
+- Full 9:16.
+- Check the IG grid crop in the app (3:4 and 4:5). Her face and the peg must sit inside the centred crop.
+- Export a 1080x1920 PNG from the graded master.
 
 ---
 
 ## 3. Pinned first comment (post within 1 minute)
 
-> Unclip it, or leave it on? 👇 Episode 02 next Friday.
+> Unclip it, or leave it on? Episode 02 decides.
 
-This is a binary question (07 §3.8) with no right answer. Unclipping an unfinished fold springs it open all at once (world rule W3), with Dot inside, which is EP02's premise, so the comments pre-argue the next episode.
+(Swap in the date only if EP02 is finished. No emoji pointer: engagement-bait texture.)
 
-**Reply plan (first hour):**
+**Why this is a real argument now**
+- The episode shows both costs.
+- **Leave it on:** every fold goes toward the clip, and Dot is right behind it (S45–S46).
+- **Unclip it:** everything springs back at once. We saw it throw you off the bed (S27), and Pleat said so twice (S29, S52), so her flat would slam open around her.
+- Neither answer is safe, so the comments argue. EP02 ("Snap") answers it, and costs £2.99.
+
+**Reply plan (first hour)**
 - Answer the first 30–50 comments.
-- "What tool?" questions get the honest stack line: *"Felt puppet look designed by me, keyframes and motion made with AI image/video tools, UI and grade done by hand in Resolve."*
-- Physics nitpicks ("you can't fold a wall") get in-world replies from the series voice, in lowercase, signed "neat :)". **Do not** do this on disclosure questions; answer those plainly.
+- Tool questions get the honest stack line: *"Felt puppet look designed by me, keyframes and motion made with AI image/video tools, UI and grade done by hand in Resolve."*
+- Physics nitpicks get in-world replies from the series voice (lowercase, "neat :)").
+- **Never** reply in-world to disclosure questions.
 
 **Linked Reels:** once EP02 is live, link EP01 → EP02 (07 §3.8).
 
@@ -76,19 +105,29 @@ This is a binary question (07 §3.8) with no right answer. Unclipping an unfinis
 
 | Platform | Cut | Length | Notes |
 |---|---|---|---|
-| **Instagram Reels (priority 1)** | Master | **1:58** | Trial Reels A/B first (`hook_variants.md`). AI info label **on** (see §6). |
-| **TikTok (priority 2)** | Master | **1:58** (≥ 65 s rule satisfied with 53 s of margin) | Add to a playlist named "FOLD HERE". AIGC label **on**. Upload a clean master (no IG watermark). |
-| **YouTube Shorts (priority 3)** | Master | 1:58 | Check the 3:00 Shorts cap in Studio on the day. Link to the next Short when it exists. |
+| **Instagram Reels (priority 1)** | Master | **2:05** | Trial Reels A/B first (`hook_variants.md`). AI info label **on** (see §6). |
+| **TikTok (priority 2)** | Master | **2:05** (clears the ≥ 65 s rule by 60 s) | Add to a playlist named "FOLD HERE". AIGC label **on**. Upload a clean master (no IG watermark). |
+| **YouTube Shorts (priority 3)** | Master | 2:05 | Check the 3:00 Shorts cap in Studio on the day. Link to the next Short when it exists. |
 | **Facebook** | **Do not post** | — | Keep the Page reel-free until 20K followers on another platform, then apply to Creator Fast Track (07 §3.3). |
-| **Support posts** (between episodes) | **25 s teaser** | 0:25 | S04 → S11 → S19 → S34 → S40 → black, with the VO lines "You know the chair." "Nobody has ever done that." "You touch nothing." End card: `FOLD HERE · EP01 on the profile`. |
-| | **Process clip** | 0:20–0:40 | Keyframe → motion → grade comparisons for S31 (the AE page turn). This is sponsor bait for tool companies (07 §3.5). |
+| **Support posts** (between episodes) | **25 s teaser** | 0:25 | S01 → S09 → S19 → S34 → S39 → black, with the VO lines "You know the chair.", "Nobody has ever done that." and "You touch nothing." End card: `FOLD HERE · EP01 on the profile`. |
+| | **Process clip** | 0:20–0:40 | Plate → comp → grade comparisons for S34 (the AE page turn) or S47 (the mesh pinch). This is sponsor bait for tool companies (07 §3.5). |
 
-**Posting time (ESTIMATE):**
-- Before you have data, post at the evening window of your audience's main time zone, around 18:00–21:00 local, on a **fixed weekday**. Friday is assumed in the copy. Change it everywhere if you change it.
-- After 3 posts, move the slot to the peak hour in IG Insights → Audience → "Most active times".
-- Keep the day fixed; consistency beats a 1-hour optimisation.
+**Cadence (realistic, from `budget.md` §3):**
+- EP01 takes about 100 h. Steady state is 40–55 h per episode.
+- **Part-time (20 h/week):** an episode every 2.5–3 weeks.
+  1. **Bank EP01–EP03 before launch.**
+  2. Then release **fortnightly**, with 2 support posts in the off-weeks.
+  3. This holds for all 8 episodes if steady-state production stays at 2.5 weeks or less per episode (3 banked + 0.8 new per release slot ≥ the episode number up to EP11).
+  4. At 3 weeks per episode the bank runs dry at EP08 (3 + ⅔ × 7 < 8). Announce a one-week gap before EP08, or move to every 3 weeks from EP05, **and say so in the caption.**
+- **Full-time (40 h/week):** weekly from EP04, once the golden set, UI template and foley library exist.
+- **Never print a date in the caption or pinned comment for an episode that isn't finished.**
 
-**Bio line (all platforms):** `Fictional series. Not affiliated with any AI company. New episode every Friday.`
+**Posting time (ESTIMATE)**
+- Start with the evening window of your main audience's time zone (around 18:00–21:00 local) on a **fixed weekday**.
+- After 3 posts, move to the peak hour shown in IG Insights.
+- Keep the weekday fixed.
+
+**Bio line (all platforms):** `Fictional series. Not affiliated with any AI company.` Add the cadence only once it is proven: `New episode every other [weekday].`
 
 ---
 
@@ -111,7 +150,9 @@ Disclose on every platform. Transparency is also the anti-slop position (06 §7.
 ## 7. Day-of checklist
 
 - [ ] The final export passes `edit_notes.md` §6 and the 06 §8.3 publish gate.
-- [ ] Captions auto-generated and corrected ("Pleat", "duvet", "Dot", "Pleat Plus").
+- [ ] Captions auto-generated and corrected ("Pleat", "duvet", "Dot", "Pleat Plus", "1982").
+- [ ] Cadence line matches the bank of **finished** episodes.
+- [ ] Corpse-read test done, if S39 is being considered for any cover.
 - [ ] Cover PNG uploaded and checked at grid crop.
 - [ ] Caption, hashtags and disclosure line pasted.
 - [ ] AI labels set on IG and TikTok.

@@ -21,7 +21,7 @@
 7. **One colour dial is the story state.** The grade changes when the rules change, so the viewer *sees* the magic without a single explaining line ([03 §2.2](03_lighting_color_art_direction.md#22-grade-recipe-state-as-a-single-dial)).
 8. **Sound makes rule changes physical:** suck-out → hit → state layer → snap back. A muted image becomes a felt event with sound on ([02 §4.3](02_voice_and_sound.md#43-signalling-a-rule-change-the-time-stop-and-similar)).
 9. **A handmade-looking miniature world hides AI drift and reads as craft.** Composited, legible UI looks designed, not generated ([03 §2.1](03_lighting_color_art_direction.md#21-tonal-rules-apply-to-every-direction), [06 §3.8](06_production_pipeline.md#38-ui-insert-production-composited-never-generated)).
-10. **It ends mid-action back at the device**, with "Episode 01" promising more. Viewers follow to see the next press, which is what follows per reach measures ([01 §6a](01_script_anatomy.md#6a-how-the-ending-is-built-obs-timings-inf-analysis), [07 §4.1](07_distribution_and_monetization.md#41-kpis)).
+10. **It ends mid-action back at the device**, with "Episode 01" promising more. (FOLD HERE keeps "end at the device" but ends on a choice, not a reach.) Viewers follow to see the next press, which is what follows per reach measures ([01 §6a](01_script_anatomy.md#6a-how-the-ending-is-built-obs-timings-inf-analysis), [07 §4.1](07_distribution_and_monetization.md#41-kpis)).
 
 ---
 
@@ -32,8 +32,8 @@
 | 1 | Script | The first sentence names the fictional product and states an impossible, domestic wish; the premise is clear within 7 s. | [01 §7a](01_script_anatomy.md#7a-the-episode-formula-fill-in-the-blanks) |
 | 2 | Script | Plain short sentences: `tools/script_lint.py` must pass. Mean ≤ 7 words, longest ≤ 14, ≥ 25% under 5 words, 0 narrator emotion words, ≤ 1 simile per 45 s, no "?" in the hook. | [01 §8b](01_script_anatomy.md#8b-mechanical-lint-thresholds-calibrated-on-this-reel) |
 | 3 | Script | Plant the climax rule on screen ≥ 30 s before it fires, and put a comic deflation before every escalation. | [01 §4d](01_script_anatomy.md#4d-rules-of-the-magic-established-then-exploited), [§4c](01_script_anatomy.md#4c-comic-deflations-where-and-why-obs-positions-inf-function) |
-| 4 | Script | End on an action at the device that opened the episode: no lesson, no CTA, ≥ 2 s without VO. | [01 §6a](01_script_anatomy.md#6a-how-the-ending-is-built-obs-timings-inf-analysis), [§8c](01_script_anatomy.md#8c-five-positive-checks-what-must-be-present) |
-| 5 | Voice | One original narrator (never a clone) in second person, present tense, at 160–170 WPM gross. Danger gets slower and quieter. One self-enacting line per episode. | [02 §3.1](02_voice_and_sound.md#31-narrator-persona-original), [§3.2](02_voice_and_sound.md#32-pace) |
+| 4 | Script | End on an action at the device that commits to one of two bad options (a real dilemma, no easy answer): no lesson, no CTA, ≥ 2 s without VO. | [01 §6a](01_script_anatomy.md#6a-how-the-ending-is-built-obs-timings-inf-analysis), [§8c](01_script_anatomy.md#8c-five-positive-checks-what-must-be-present) |
+| 5 | Voice | One original narrator (never a clone) in second person, present tense, at about 145–170 WPM gross, set by the episode's silent picture beats. Danger gets slower and quieter. One self-enacting line per episode. | [02 §3.1](02_voice_and_sound.md#31-narrator-persona-original), [§3.2](02_voice_and_sound.md#32-pace) |
 | 6 | Look | Generate every shot in the neutral state. The story state is **one dial** added in the grade (in over about 2 s, out in 1 frame). UI inserts stay outside the grade. | [03 §2.2](03_lighting_color_art_direction.md#22-grade-recipe-state-as-a-single-dial) |
 | 7 | Look | Tonal floor: lifted blacks, p95 ≤ 0.78, no clipped highlights, handmade materials, the negative prompt on every generation, and the anti-slop QC at phone size. | [03 §2.1](03_lighting_color_art_direction.md#21-tonal-rules-apply-to-every-direction), [§3.7](03_lighting_color_art_direction.md#37-negative-prompt-use-everywhere-trim-per-tool), [§5](03_lighting_color_art_direction.md#5-anti-slop-visual-checklist-qc) |
 | 8 | Character | Golden-set references plus locked descriptors pasted verbatim. Never use a generated frame as a reference. Each character owns one colour and one silhouette. | [04 §3.1](04_character_and_world.md#31-the-reference-package-bible--build-it-before-any-shot), [§3.2](04_character_and_world.md#32-locked-descriptor-text-template), [§2](04_character_and_world.md#2-why-it-works-principles-of-appealing-stylized-characters-for-short-form) |
@@ -42,7 +42,7 @@
 | 11 | Edit | Hard cuts only, plus one dip to black and a title of about 3 s. No burned-in captions. Faces and UI inside the safe zones. | [05 §4.6](05_editing_playbook.md#46-caption-decision), [§4.5](05_editing_playbook.md#45-safe-zones-for-ig-reels--tiktok-overlays-estimate-the-platforms-move-their-ui-re-check-on-a-phone-before-each-season) |
 | 12 | Sound | One commissioned bed per series, carved rather than ducked. A reusable rule-change kit. Withhold one expected sound per episode. Mix to −14 LUFS and ≤ −1 dBTP. | [02 §4.1](02_voice_and_sound.md#41-music-bed), [§4.3](02_voice_and_sound.md#43-signalling-a-rule-change-the-time-stop-and-similar), [§4.5](02_voice_and_sound.md#45-mix-and-delivery-targets) |
 | 13 | Pipeline | UI is composited, never generated. Hands use start and end frames. Every hero or risky shot has a planned fallback before it is rolled. | [06 §3.8](06_production_pipeline.md#38-ui-insert-production-composited-never-generated), [§8](06_production_pipeline.md#8-qc-gates) |
-| 14 | IP / trust | No real companies, products, people or trade dress. Search fictional names before launch. Disclose AI use on every post. | [07 §3.1](07_distribution_and_monetization.md#31-concept-guardrails-so-the-newsjack-is-safe), [§6](07_distribution_and_monetization.md#6-risk-and-compliance-checklist), [06 §7.2](06_production_pipeline.md#72-ai-content-disclosure-labels-res) |
+| 14 | IP / trust | No real companies, products, people or trade dress. **Beat-map every script against the reference before lock: share at most the five genre devices** (newsjack opener, second-person present, one self-enacting line, ignored advice → do it anyway, end at the device). Search fictional names first. Disclose AI use on every post. | [07 §3.1](07_distribution_and_monetization.md#31-concept-guardrails-so-the-newsjack-is-safe), [§6](07_distribution_and_monetization.md#6-risk-and-compliance-checklist), [06 §7.2](06_production_pipeline.md#72-ai-content-disclosure-labels-res) |
 | 15 | Distribution | Every episode is ≥ 65 s (target 100–125 s). Test hooks with Trial Reels. Pin a binary-question comment. Judge on sends and follows per reach, not likes. | [07 §3.4](07_distribution_and_monetization.md#34-episode-length-per-platform), [§4.2](07_distribution_and_monetization.md#42-how-to-iterate), [§4.1](07_distribution_and_monetization.md#41-kpis) |
 
 ---
@@ -65,7 +65,7 @@ The evidence, all from search snippets:
   - 9:16 output and first/last-frame support are **unconfirmed**
   - one FAQ reports frame-rate wobble and a coin-flip success rate on complex physics
 - Kling 4.0 reportedly launched on 2026-10-15 (30 s clips, 10 keyframes). Its API and pricing are unclear, so it is **test-only**.
-- **Decision gate:** run a 3-shot bake-off (a hands shot, a cloth fold, a 7 s face hold) on Kling and Omni before EP01 production. See `series/EP01/budget.md`.
+- **Decision gate:** run a 4-shot bake-off on Kling and Omni before EP01 production: a body inside a folding duvet, a fitted-sheet fold, a hands shot, and a 4.5 s face hold. **Native 9:16 output and first/last-frame support are pass/fail for Omni.** If Omni fails, its shots move to Kling with the listed fallbacks. Four physics shots are comp-primary regardless. See `series/EP01/shot_list.md` §0 and `budget.md`.
 
 **R2. Series concept.**
 - **FOLD HERE**, an AI clothes peg that folds anything. It combines 03 Direction A's look, 03 Direction B's blueprint-blue logic, 04's felt cast rules and 07's newsjack guardrails.
@@ -74,16 +74,16 @@ The evidence, all from search snippets:
 
 **R3. Shot count.**
 - The reference has **56 picture shots + 1 FX transition + 1 title**. That is 05's frame-verified count; the detector said 52–54 and the other chapters quote those.
-- Our target is **48–56 picture shots** per episode. EP01 has 55 plus the title.
+- **Not a target.** v1 matched the reference's count, and the critique rightly called it part of a trace. Cut as many shots as the story needs; most episodes will land between 40 and 60. EP01 v2 has 52 plus an in-world title.
 
 **R4. Average shot length.**
 - The reference averages **2.24 s, median 2.08 s** (05). The 2.4 s figure in 03 and 04 came from detection.
-- Target ASL is 2.0–2.3 s. EP01 is 2.09 s.
+- **Not a target.** Pace comes from each act's job (EP01 v2: Act 1 at 2.1 s, Act 3 at 2.8 s; overall 2.34 s). Reaction-after-spectacle and hold-when-the-state-changes (05 §3) still apply.
 
 **R5. Pace and words.**
 - The reference has **351 words** (01; 06's "about 300" is superseded) at **171 WPM gross, 256 articulation**.
-- Plan at **160–170 WPM gross**. The linter's 175 WPM estimate runs slightly short.
-- EP01 has 299 words, 112 s of VO, 160 WPM.
+- Plan at **about 145–170 WPM gross**. Episodes with more silent picture beats sit at the low end. The linter's 175 WPM estimate runs short; time scratch VO for real.
+- EP01 v2 has 292 words, 119 s of VO, 147 WPM.
 
 **R6. Music under VO.**
 - **Carve and automate; never duck** (02 §4.1). This replaces 06 §3.9's "duck 8–12 dB".
@@ -101,14 +101,17 @@ The evidence, all from search snippets:
 
 **R10. Cadence.**
 - **Bank 3 episodes before launch** (07 says 1–3, 06 says 2).
-- Release weekly only if full-time. Part-time, go fortnightly with 2 support posts a week. A slipped weekly promise costs more than a slower honest one.
+- Release weekly only if full-time. Part-time (2.5–3 weeks per episode), go fortnightly with 2 support posts a week. The arithmetic is in `series/EP01/publish_kit.md` §5.
+- **Never print a release date for an episode that isn't finished.** A slipped promise costs more than a slower honest one.
 
 **R11. Episode length.**
 - Target **100–125 s**, hard floor **65 s** (TikTok Creator Rewards needs more than 1 min; keep a margin), ceiling 150 s.
 - The reference's 129 s is the upper edge, not the target.
 
 **R12. Title card.**
-- About **3.2 s total**: 8-frame fade, 7 frames of black, 1 s fade-in, about 2 s hold. No end-card CTA (05 and 07 agree once 07 §3.5's "announce on the end card" moves to the caption).
+- About **3.6 s total**: 8-frame fade, 7 frames of black, then a **hard cut into an in-world title** (FOLD HERE printed on the Pleat box's inside flap) held about 3 s.
+- v1's dark ground with a diagonal line mirrored the reference's card, so it was dropped.
+- No end-card CTA (05 and 07 agree once 07 §3.5's "announce on the end card" moves to the caption).
 
 **R13. Narrator.**
 - **A human actor, or your own voice if it fits the spec**, is the default (06 §2.3 and 02 agree).
@@ -138,14 +141,15 @@ The evidence, all from search snippets:
 
 **B. Script (5 h)**
 - [ ] Fill the 01 §7a formula.
-- [ ] Draft, read aloud and time it (100–125 s at about 165 WPM gross ≈ 275–345 words).
+- [ ] Draft, read aloud and time it (100–125 s at about 145–170 WPM gross ≈ 240–355 words).
 - [ ] Run `python3 tools/script_lint.py series/EP##/script.txt` until every check passes.
 - [ ] Answer the 10 manual checks in the shot list's self-check table.
 - [ ] Write 5+ hook variants.
 - [ ] Lock the script, then record a scratch VO.
 
 **C. Plan (2–4 h)**
-- [ ] Write the shot list from the scratch-VO onsets: 48–56 shots, about 20% UI front-loaded, hero and risk flags with fallbacks.
+- [ ] Write the shot list from the scratch-VO onsets. Use as many shots as the story needs. Include at least one UI text beat per act that carries the plot muted, and hero and risk flags with fallbacks.
+- [ ] Beat-map the script against the reference (`series/EP01/shot_list.md` §5 format). Fix any beat that matches beyond the five allowed devices.
 - [ ] Write the UI copy per screen.
 - [ ] Write the sound cue sheet.
 - [ ] Budget the generations (06 §6.1).
