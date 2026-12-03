@@ -1,0 +1,99 @@
+# FOLD HERE · Episode 01 · "More Room"
+# Locked script v06 · 2026-12-03 · target runtime 1:58 (VO 0:00-1:52, silent reach 1:52-1:55, dip + title 1:55-1:58.3)
+# Format: "VO:" = narration (the only lines the linter reads). [UI: ...] = text on Pleat's display or the box, composited, never spoken unless the VO line repeats it. [NOTE: ...] = picture/sound direction. [S##] = shot number in shot_list.md.
+# Pause marks inside notes: / = 0.4 s, // = 1.0 s, /// = 1.6 s.
+
+[S01 NOTE: 1:40 a.m. A bedsit three metres by four. You sit on the bed in a tomato-red dressing gown, a kraft box on your knees. The clothes chair towers in the foreground. Dot's radio murmurs through the left wall.]
+VO: Pleat 2 is out today, and it can fold anything.
+[S02 UI box lid: "pleat 2" · round sticker "NEW" · under the lid, 2-pt small print: "*pleat folds toward its clip. do not clip to people."]
+[S02 UI display boots: "hi! i'm pleat 2" / "v2.0 · folds anything"]
+VO: So you clip it to the chair.
+VO: You know the chair.
+[NOTE: / ]
+VO: You tell it: "All of it. Even the fitted sheet."
+[S05 UI display types, lowercase, in sync with the VO: "> all of it. even" / "the fitted sheet"]
+VO: It plays a little song while it thinks.
+[S06 UI: "thinking ♪" / "00:04" ... jump ... "10:52". Pleat's music-box song is audible from here to 13.0 s.]
+VO: The song is eleven minutes long.
+[NOTE: // you eat dry cereal from the box while the song plays.]
+VO: Then the pile starts to move.
+VO: Sleeves cross.
+VO: Socks find each other.
+VO: The fitted sheet folds into a perfect square.
+VO: Nobody has ever done that.
+[NOTE: // ]
+VO: One sock is left over.
+[S14 UI: "done! neat :)" / "folded 36 of 37" (the screen never says "sock"; the VO and the picture do)]
+VO: Pleat doesn't know where it goes.
+VO: Neither do you.
+[NOTE: / the yellow sock in your hand. Hold it. Never explain it.]
+VO: Through the wall, Dot's radio is on.
+VO: It always is.
+[S16 NOTE: establish THE SHARED WALL: rose-sprig wallpaper, an embroidered sampler in a frame, slatted streetlight. This is the wall you will clip at 55 s.]
+VO: You clip it to the duvet, just to see.
+[S18 UI, the planted rule: "tip :)" / "i fold toward my clip"]
+[NOTE: // SUCK-OUT 0.4 s, then the first crease hit.]
+VO: The duvet folds in half.
+VO: With you inside.
+VO: Then in half again.
+[NOTE: grade ramps from normal to deep Prussian blue over 2 s, inside a locked wide. Hard cut from black to the eye ECU.]
+VO: It's dark.
+VO: It's warm.
+VO: It's getting smaller.
+VO: You say stop.
+VO: It doesn't get out.
+[NOTE: SELF-ENACTING LINE. Progressive cloth-muffle across both sentences: low-pass 8 kHz to 600 Hz, -8 dB, the word "out" barely there. The voice is being folded in with you.]
+[S22 UI: "free folds: 0 of 3" / "unfolding..."]
+VO: Free folds: none left.
+VO: The duvet springs open.
+[NOTE: grade snaps back to normal in ONE frame on the sheet-shake "fwap". Duvet now has crisp crease lines (damage persists).]
+VO: Put it back in the box.
+[NOTE: /// 1.6 s, pad only. Picture contradicts the line: your thumb is already on the display.]
+[S25 UI, two screens 0.8 s each: "pleat+ · no limits" / "£4.99 a month", then "squeeze to buy" / "neat :)"]
+VO: You buy Pleat Plus.
+[S26-S27 UI: "thank you!" / "ROOM unlocked" then "ROOM" / "0"]
+VO: It unlocks a wheel on its side.
+VO: You clip it to the wallpaper.
+[NOTE: the SAME shared wall as S16.]
+VO: One click.
+[S29 UI: "ROOM" / "+1"]
+VO: This time, you stand back by the door.
+[NOTE: // ]
+VO: The wall folds back like a page.
+[NOTE: NO SFX on the first wall fold. Pad only. Grade step B1, "a shade bluer", stays on for the rest of the episode.]
+VO: Behind it, there's more wall.
+[NOTE: // a slightly cleaner rectangle where the sampler used to hang. Unnarrated.]
+VO: So you give it three more.
+[S33 UI: "ROOM" / "+4"]
+VO: A small hallway opens up.
+[NOTE: grade step B2, "blueprint". Unnarrated gag: the new hallway has a light switch. You flick it. A bulb comes on.]
+VO: You've never had a hallway.
+VO: You drop a spoon.
+VO: It lands.
+VO: Then it lands again, far away.
+[NOTE: the echo of the spoon arrives 0.9 s late, small and far. // ]
+VO: You lie down.
+VO: You stretch out both arms.
+VO: You touch nothing.
+[NOTE: // wonder peak. No room tone at all, pad only.]
+VO: The hallway is still growing.
+[S41 UI: "ROOM" / "+5" ... "+6" ... "+7" (the wheel turns by itself)]
+VO: You only gave it four clicks.
+VO: Then Dot's radio gets louder.
+VO: It's coming from your hallway.
+VO: Every fold goes toward the clip.
+VO: You clipped it to her wall.
+[NOTE: picture repeats the S28 clip moment, 0.8 s, now in blue.]
+VO: Your flat has never been this big.
+VO: Hers has never been this small.
+VO: Through the crease, you see Dot.
+[NOTE: picture first: the crease opens like a buttonhole 0.8 s before "Dot". Her room is warm and ungraded. // ]
+VO: She's asleep in her chair.
+[NOTE: unnarrated: one yellow sock on her left foot, the pair of yours. Radio on her lap. Glasses pushed up into her perm.]
+VO: Her chair is right behind the clip.
+[NOTE: blue light leaks through the crease into her warm room. SUCK-OUT 0.4 s.]
+VO: You run.
+VO: The hallway you wanted is in the way.
+VO: You reach for Pleat.
+[S55 NOTE: no VO for 3 s. Your hand stretches toward the peg on the creased wallpaper, fingertips short of it. Display: "ROOM" / "+12 neat :)". Cut before contact. Riser, hard cut.]
+[S56 TITLE: FOLD HERE / EPISODE 01 · dashed fold line · see edit_notes.md]
