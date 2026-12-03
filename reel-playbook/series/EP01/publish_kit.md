@@ -11,7 +11,7 @@ Built on 07 §3 (launch plan) and 06 §7.2 (disclosure).
 **Line 1, the hook (it shows before "more"; ≤ 8 words):**
 > Pleat 2 can fold anything. Read the lid.
 
-v1's "Even the chair" was wrong: Pleat folds the laundry *on* the chair. "Read the lid" sends people back to the small print on the box (S31, held still at 1:04): pause-bait and a rewatch reason.
+v1's "Even the chair" was wrong: Pleat folds the laundry *on* the chair. "Read the lid" sends people back to the small print on the box (S31, held still at 1:01): pause-bait and a rewatch reason.
 
 **Full caption:**
 ```
@@ -46,7 +46,7 @@ Fictional product, fictional company. Story, design, voice and edit by [your nam
 
 ## 2. Cover frame
 
-**Default cover: S01, the chair mountain.** A laundry mountain taller than her, a tiny peg in her hand, her deadpan face.
+**Default cover: S01a, the chair mountain.** A laundry mountain taller than her, a tiny peg in her hand, her deadpan face.
 - It is the hook image, it is instantly relatable, and it carries no misreading risk.
 - **Not** the title card (07 §3.7). **Not** Dot (she is a reveal).
 
@@ -57,7 +57,7 @@ Fictional product, fictional company. Story, design, voice and edit by [your nam
   1. Show the S39 thumbnail at 200 px wide to 3 people who haven't seen the episode.
   2. Ask: "What's happening in this picture?"
   3. If anyone says dead, hurt, murdered or similar, S39 is out.
-- Only a pass makes S39 eligible as a cover A/B against S01, on a later episode's cover test, never on EP01's launch.
+- Only a pass makes S39 eligible as a cover A/B against S01a, on a later episode's cover test, never on EP01's launch.
 
 **Text on the cover**
 - A small `EP 01` label top-left, in Recursive Mono, #DCE6F0 on a 60% #0F213B chip. This is the series cover template: the same corner and font every episode.
@@ -79,7 +79,8 @@ Fictional product, fictional company. Story, design, voice and edit by [your nam
 **Why this is a real argument now**
 - The episode shows both costs.
 - **Leave it on:** every fold goes toward the clip, and Dot is right behind it (S45–S46).
-- **Unclip it:** everything springs back at once. We saw it throw you off the bed (S27), and Pleat said so twice (S29, S52), so her flat would slam open around her.
+- **Unclip it:** everything springs back at once. We saw it throw you off the bed (S27), and Pleat said so twice (S29, S52). And the last seconds show what that means for her: **your pull on the peg already jerks the wall behind her headrest, and her sleeping head nods with it (S52i)**. She is pressed against the clip, so the spring-back that threw you across a room would hit an 81-year-old first.
+- **What she's doing in the last shot is not in doubt:** it is the S26 grip-and-pull (unclipping), not the S23 squeeze (buying). The question is whether she should finish it.
 - Neither answer is safe, so the comments argue. EP02 ("Snap") answers it, and costs £2.99.
 
 **Reply plan (first hour)**
@@ -105,11 +106,11 @@ Fictional product, fictional company. Story, design, voice and edit by [your nam
 
 | Platform | Cut | Length | Notes |
 |---|---|---|---|
-| **Instagram Reels (priority 1)** | Master | **2:05** | Trial Reels A/B first (`hook_variants.md`). AI info label **on** (see §6). |
-| **TikTok (priority 2)** | Master | **2:05** (clears the ≥ 65 s rule by 60 s) | Add to a playlist named "FOLD HERE". AIGC label **on**. Upload a clean master (no IG watermark). |
-| **YouTube Shorts (priority 3)** | Master | 2:05 | Check the 3:00 Shorts cap in Studio on the day. Link to the next Short when it exists. |
+| **Instagram Reels (priority 1)** | Master | **2:01** | Trial Reels A/B first (`hook_variants.md`). AI info label **on** (see §6). |
+| **TikTok (priority 2)** | Master | **2:01** (clears the ≥ 65 s rule by 56 s) | Add to a playlist named "FOLD HERE". AIGC label **on**. Upload a clean master (no IG watermark). |
+| **YouTube Shorts (priority 3)** | Master | 2:01 | Check the 3:00 Shorts cap in Studio on the day. Link to the next Short when it exists. |
 | **Facebook** | **Do not post** | — | Keep the Page reel-free until 20K followers on another platform, then apply to Creator Fast Track (07 §3.3). |
-| **Support posts** (between episodes) | **25 s teaser** | 0:25 | S01 → S09 → S19 → S34 → S39 → black, with the VO lines "You know the chair.", "Nobody has ever done that." and "You touch nothing." End card: `FOLD HERE · EP01 on the profile`. |
+| **Support posts** (between episodes) | **25 s teaser** | 0:25 | S01a → S09 → S19 → S34 → S39 → black, with the VO lines "You know the chair.", "Nobody has ever done that." and "You touch nothing." End card: `FOLD HERE · EP01 on the profile`. |
 | | **Process clip** | 0:20–0:40 | Plate → comp → grade comparisons for S34 (the AE page turn) or S47 (the mesh pinch). This is sponsor bait for tool companies (07 §3.5). |
 
 **Cadence (realistic, from `budget.md` §3):**

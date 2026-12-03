@@ -1,5 +1,29 @@
 # FOLD HERE · EP01: revision notes (companion to CRITIQUE.md)
 
+## Final pass (post re-review): script v07 → v08, 2026-12-03
+
+Applies "Re-review (v07)" in `CRITIQUE.md`, items R1–R8. All automated linter checks pass (58 sentences, 287 words, mean 4.95, longest 10, 36.2% under 5 words, 0 "?"; output pasted in SL §6). **Runtime 2:04.9 → 2:01.2** (2,908 frames); VO ends at 114.67 s.
+
+| Item | What changed | Files |
+|---|---|---|
+| **R1** (MAJOR) S52 contradicted the buy gesture | S52 is now the **S26 grip-and-pull**, not a press: fingers close round the peg and start to pull, the wallpaper tents toward her, the jaws hold (NEG: peg coming free, jaws opening, fingers pressing the jaws). A **0.6 s insert, S52i** (116.44–117.04), reuses the S46 keyframe in W: the bulge behind Dot's headrest jerks toward the wall with the pull and her sleeping head nods. Then back to the hand, fade. The pinned-comment reasoning now cites S52i, and the muted test gains question 6 ("buying more or pulling it off?"). | SCR, SL §1/§2/§3/§4, SV §4/§5, UI §4, ED §1/§3/§4/§6, PK §3, BU §1, BIB arc row 01 |
+| **R2** (MAJOR) bible W3 contradicted the episode | W3 replaced with the critic's row (run-out **pauses**; unclip or a **lapsed paid** subscription springs open), shown first at EP01 43–57 s. EP07 "Card Declined" still works (a decline is a lapse). Continuity line fixed: it is Dot's sock in your laundry, and she wears its pair. Also: the device line no longer calls it a "one-button design" (it has no buttons), and it now names the unclip gesture so no later episode stages an unclip as a squeeze. | BIB §2, §3 |
+| **R3** "Its one button says Plus." | → "Pleat suggests Plus." / "You squeeze." Explicit subject, no button. S23 now says the **jaws** are squeezed. | SCR, SL, SV §1/§2, UI §4 |
+| **R4** "You find the clip. / You pull it off." | → "So you pull it off." (−1.2 s) | SCR, SL, SV |
+| **R5** trims | Critic's trims applied as given: S13 3.90 → 3.40 (to the VO tail), S17 3.44 → 3.04, S20 4.54 → 3.64 (now S20a + S20b), S39 4.91 → 4.11, plus R4 and the shorter R3 lines; R1 adds 0.6 s. Net −3.7 s. The 1.6 s box pause and S22's stillness are untouched. Dot's radio murmur now holds under "Including you." (S28), so the act's button doesn't play as an ending. | SCR, SL, SV, ED |
+| **R6** S01 held 2.64 s | Cut at **1.1 s** on the sock landing to S01b, a 4x crop of the same plate on the peg in her hand, under "fold anything". Still over master-playbook rule 10's 0.7 s: logged in ED §2 as a deliberate exception (the gag image needs about a second). SL §5 row 1 is re-scored honestly as **function only** (an early cut onto the product), so the tally is now 15 broken / 4 kept / 2 function only. | SCR, SL, ED, HV, BU |
+| **R7** S20 matched the reference's image class | "You say stop." plays on the fringe ECU (S20a, 1.3 s, B3); on "The word" the picture **cuts out to the whole bedsit from the door** (S20b, N0) with Dot's radio murmuring, unfiltered, while the VO muffles. S22 returns to the identical S20b plate (no extra generation). | SCR, SL, SV §3, ED |
+| **R8** small inconsistencies | Script S40 note now `room +11 m²` (no ":)"; the count stays 7). SL §5 row 23 corrected: the reference's hand **closes on the mouse** (01 B24), so EP01's hand-on-device staging is close to it; it stays as the allowed "end at the device" device because the on-screen dilemma is new. | SCR, SL §5 |
+| Optional: macro-shape | BIB format promise 6 now bars repeating wish → wonder → neighbour pays → hand at device in consecutive episodes from EP03, and limits ending gestures to ones the episode has defined. | BIB §1 |
+
+**A coincidence to note honestly:** R1, R6 and R7 each add a cut, so EP01 now has 56 picture segments (ASL 2.10 s), the same as the reference's 56 shots (ASL 2.24 s). It wasn't targeted, and the beat map (SL §5) is the real originality test, but a critic counting shots will see it.
+
+**Other knock-ons:** every timecode after 22.9 s re-conformed (SL §1, SV §1/§3–§5, UI §4, ED §1/§3/§4, BIB W-table); the bake-off swaps S20 (now 1.3 s) for S52, the shot that must read muted; the budget adds 30 s of Kling for S52i (EP01 variable ≈ $630, was $625); publish lengths are 2:01.
+
+**Cold read of the changed lines (VO only, as a stranger):** "It waits. / Pleat suggests Plus. / You squeeze." reads clearly: the subject is Pleat, and "Pleat Plus has no limits." confirms the purchase 1.2 s later. "It starts folding again. / So you pull it off." has one residual risk: sound-only, "it" could be heard as the duvet. Picture (S26) and the next line settle it. If the muted or sound-only test snags here, the one-word fix is "So you pull Pleat off." I kept the coordinator's wording.
+
+---
+
 ## CHANGELOG: v1 (script v06) → v2 (script v07), 2026-12-03
 
 Every item in `CRITIQUE.md` is listed below with what changed, or why it was declined. File abbreviations:
@@ -158,6 +182,8 @@ The middle and end were rebuilt from FOLD HERE's own rules instead of being re-w
 | 57–59 | Run, in the way, "You put your hand on Pleat." | Clear. Sound-only viewers hold "springs back at once" from line 33, so the dilemma lands even before the tip text. |
 
 **Residual risks I'd flag to the critic:**
-- Fixed in final pass: "It has one button." became "Its one button says Plus." so sound-only listeners know the squeeze buys the subscription.
-- The episode now runs 2:04.9, at the top of the 100–125 s band.
+- Fixed in final pass: "It has one button." became "Its one button says Plus." so sound-only listeners know the squeeze buys the subscription. *(Superseded in v08: "Pleat suggests Plus. / You squeeze." See Final pass, R3.)*
+- The episode now runs 2:04.9, at the top of the 100–125 s band. *(v08: 2:01.2.)*
 - Act 2 is the longest act (35%). The muted test (ED §6) will show whether the inside/outside alternation holds attention.
+
+- Final line fix (main session): "So you pull it off." became "So you pull Pleat off." so the subject is unambiguous by ear (word count unchanged).

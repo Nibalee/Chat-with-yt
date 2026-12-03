@@ -1,6 +1,6 @@
 # FOLD HERE · Episode 01 · "More Room"
-# Locked script v07 · 2026-12-03 · rewritten after CRITIQUE.md (see REVISION_NOTES.md)
-# Target runtime 2:04.9: VO 0:00-1:59.0, silent press 1:59.0-2:01.6, dip, then in-world title 2:01.9-2:04.9.
+# Locked script v08 · 2026-12-03 · v07 rewritten after CRITIQUE.md; v08 = final pass after the re-review (see REVISION_NOTES.md)
+# Target runtime 2:01.2: VO 0:00-1:54.7, silent pull (with the 0.6 s Dot insert) 1:54.7-1:57.9, dip, then in-world title 1:58.2-2:01.2.
 # Format: "VO:" = narration (the only lines the linter reads).
 #   [UI ...] = text on Pleat's display or the box. Composited, never generated, and never spoken unless the VO says so.
 #   [NOTE ...] = picture/sound direction. [S##] = shot number in shot_list.md.
@@ -12,7 +12,7 @@
 #   - Dot's armchair backs onto that far end.
 
 # ACT 1 - THE CHAIR
-[S01 NOTE: frame 0 is the gag. A laundry mountain on a bentwood chair, taller than you. You stand beside it in a tomato-red dressing gown, holding a tiny wooden peg. One sock slides off at 1.0 s.]
+[S01 NOTE: frame 0 is the gag. A laundry mountain on a bentwood chair, taller than you. You stand beside it in a tomato-red dressing gown, holding a tiny wooden peg. One sock slides off and lands at 1.1 s: CUT on the landing to S01b, an ECU of the tiny peg in your hand (a crop of the same plate), so "fold anything" lands on the peg.]
 VO: Pleat 2 is out today, and it can fold anything.
 VO: You clip it to the chair.
 [S02 NOTE: on tiptoe, you clip Pleat to a sleeve at the summit. Clack.]
@@ -51,26 +51,25 @@ VO: It's the size of a pillow.
 [S19 NOTE: hard cut OUT to the warm room, N0. On the bed, a pillow-sized quilted bundle with faint blueprint-blue light in its seams, and Pleat on top.]
 VO: You say stop.
 VO: The word doesn't get out.
-[S20 NOTE: SELF-ENACTING. Progressive cloth-muffle across both lines (sound_and_voice.md §3).]
+[S20 NOTE: SELF-ENACTING. "You say stop." plays inside, on the fringe ECU (S20a, B3, 1.3 s). On "The word", CUT OUT to the whole bedsit from the door (S20b, N0): the bundle small on the bed, Dot's radio murmuring through the left wall. The muffled line plays over a room that can't hear it (sound_and_voice.md §3).]
 [S21 UI: "free folds: 0 of 3", then refresh: "paused" / "squeeze for pleat+"]
 VO: Free folds: none left.
 VO: It doesn't open.
 VO: It waits.
-[S22 NOTE: the bundle on the bed, perfectly still, LED blinking patiently. Dot's radio murmurs through the wall, unbothered.]
-VO: Its one button says Plus.
-VO: You squeeze it.
-[S23 NOTE: the peg's spring compresses from underneath the cloth. You are squeezing it from inside. The LED blinks twice.]
+[S22 NOTE: back to the S20b frame (same plate): the bundle on the bed, perfectly still, LED blinking patiently. Dot's radio murmurs through the wall, unbothered.]
+VO: Pleat suggests Plus.
+VO: You squeeze.
+[S23 NOTE: the peg's JAWS are pressed together from underneath the cloth: you are squeezing it from inside. Pleat has no button; squeezing the jaws is its only input. The LED blinks twice.]
 [S24 UI: "thank you! neat :)" / "pleat+ · no limits"]
 VO: Pleat Plus has no limits.
 VO: It starts folding again.
 [S25 NOTE: crease hit #3. The bundle folds down to the size of a loaf. The blue seams get brighter.]
-VO: You find the clip.
-VO: You pull it off.
-[S26 NOTE: a bulge of felt fingers under the cotton grips the peg, tugs, and it pops off.]
+VO: So you pull Pleat off.
+[S26 NOTE: a bulge of felt fingers under the cotton closes round the peg and PULLS. It pops off. This grip-and-pull is the unclip gesture; S52 repeats it exactly.]
 VO: Everything springs back at once.
 [S27 NOTE: "FWAP". The bundle bursts flat and flings you off the bed. The blue seams vanish in ONE frame. The duvet keeps crisp crease lines.]
 VO: Including you.
-[S28 NOTE: you land in a heap, gown over your head. Pleat clatters beside you.]
+[S28 NOTE: you land in a heap, gown over your head. Pleat clatters beside you. Dot's radio murmur holds under "Including you." so her loop is still audibly open as the act resolves.]
 [S29 UI, the second plant, after the fact: "tip :) if you unclip," / "it all springs back"]
 VO: On the floor, your fingertips touch both walls.
 [S30 NOTE: overhead. You lie across the room's width, arms out. Your left knuckles are flat on the radio wall (the warm seam is by your hand); your right knuckles are on the radiator. This is the wish, planted in a picture.]
@@ -98,7 +97,7 @@ VO: You touch nothing.
 
 # ACT 4 - THE BILL
 VO: The hallway is still growing.
-[S40 UI: "room +11 m² :)", then "+12"]
+[S40 UI: "room +11 m²", then "+12"]
 VO: Pleat is a long way off now.
 [S41 NOTE: long-lens view from the floor. The far end recedes; the amber LED gets smaller.]
 VO: Then Dot's radio gets louder.
@@ -117,5 +116,5 @@ VO: She won't even say stop.
 VO: You run.
 VO: The hallway you wanted is in the way.
 VO: You put your hand on Pleat.
-[S52 NOTE: no VO for 2.6 s. Your felt fingers are on the jaws. The display refreshes: "tip :) if you unclip," / "it all springs back". Your fingers start to press, and the spring gives a millimetre. Fade out. Leave it on and Dot is folded; unclip it and her flat slams open around her.]
+[S52 NOTE: no VO for 2.9 s. Your felt fingers close round the peg exactly as in S26 and start to PULL; the creased wallpaper stretches a few millimetres toward you; the jaws hold. The display refreshes: "tip :) if you unclip," / "it all springs back". After the tip has been up 1.2 s, a 0.6 s INSERT (S52i, the S46 plate, W): the bulge behind Dot's headrest jerks toward the wall with your pull, and her sleeping head nods with it. Cut back to your hand, still pulling. Fade out. Leave it on and Dot is folded; pull it off and everything springs back at once, with Dot pressed against the clip.]
 [S53 TITLE: in-world. A kraft flap from the Pleat box: a dashed line, "FOLD HERE", stamped "episode 01". See edit_notes.md §4.]

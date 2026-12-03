@@ -1,4 +1,4 @@
-# FOLD HERE · EP01: UI spec (v2, script v07: Pleat 2 display, packaging, title)
+# FOLD HERE · EP01: UI spec (v3, script v08: Pleat 2 display, packaging, title)
 
 **Production rule:** all text is composited, never generated (06 §3.8). Every plate shows a blank grey-white e-paper window, and the copy below is tracked onto it.
 - Build in Figma at 2x: the display artboard is 1100 x 420 px, which maps to the window aspect 2.6:1.
@@ -62,7 +62,7 @@
 
 ---
 
-## 4. Copy for every screen (timed to script v07)
+## 4. Copy for every screen (timed to script v08)
 
 Times are in seconds. Each lock point is the VO word the event lands on.
 
@@ -70,15 +70,15 @@ Times are in seconds. Each lock point is the VO word the event lands on.
 |---|---|---|---|
 | S04 | 6.18 → 7.71 | `on it :)` / `oldest first` | Full refresh at 6.25, on "starts". The music-box song begins on the refresh. |
 | S11 | 19.33 → 21.19 | `done! neat :)` / `free folds: 2 left` | Refresh at 19.40. Line 2 is the **meter plant**, so the S21 "0 of 3" is a payoff, not a rescue. |
-| S15 | 28.30 → 29.73 | `tip :)` / `i fold toward my clip` | Refresh at 28.35, in the VO gap. **Rule plant 1.** It holds 1.0 s readable before the suck-out. |
-| S21 a | 44.39 → 45.90 | `free folds: 0 of 3` | Refresh at 44.45 ("Free") |
-| S21 b | 45.90 → 47.35 | `paused` / `squeeze for pleat+` | Refresh at 45.90. No ":)" here: the politeness is saved for "thank you". |
-| S24 | 51.56 → 53.41 | `thank you! neat :)` / `pleat+ · no limits` | Refresh on the S23 chime at 51.60. Line 2 arrives at 52.3 ("no limits"). |
-| S29 | 61.10 → 62.60 | `tip :) if you unclip,` / `it all springs back` | Refresh at 61.15. **Rule plant 2**, comically after the fact. 21 and 19 characters. |
-| S31 | 64.66 → 67.98 | Inner lid rim: `*pleat folds toward its clip. do not clip to people.` | Static, no refresh. The box is held still through the 1.6 s pause. |
-| S40 | 89.55 → 91.57 | `room +11 m²` → `room +12 m²` | Partial refresh at 90.6 ("growing") |
-| S44 | 99.23 → 101.65 | `room +14 m²` / `borrowed: next door :)` | Full refresh at 99.30. **The muted turn**, in Pleat's own literal, polite voice (22 characters). |
-| S52 | 119.40 → 121.63 | `tip :) if you unclip,` / `it all springs back` | Full refresh at 119.6, under your fingers. It repeats S29 word for word, and that repetition *is* the dilemma. |
+| S15 | 27.80 → 29.23 | `tip :)` / `i fold toward my clip` | Refresh at 27.85, in the VO gap. **Rule plant 1.** It holds 1.0 s readable before the suck-out. |
+| S21 a | 42.59 → 44.10 | `free folds: 0 of 3` | Refresh at 42.65 ("Free") |
+| S21 b | 44.10 → 45.55 | `paused` / `squeeze for pleat+` | Refresh at 44.10. No ":)" here: the politeness is saved for "thank you". This is the only instruction Pleat gives for buying, and it matches the device (no buttons; squeezing the jaws is the only input). The VO paraphrases it as "Pleat suggests Plus. / You squeeze." |
+| S24 | 49.23 → 51.08 | `thank you! neat :)` / `pleat+ · no limits` | Refresh on the S23 chime at 49.27. Line 2 arrives at 50.0 ("no limits"). |
+| S29 | 57.54 → 59.04 | `tip :) if you unclip,` / `it all springs back` | Refresh at 57.59. **Rule plant 2**, comically after the fact. 21 and 19 characters. |
+| S31 | 61.10 → 64.42 | Inner lid rim: `*pleat folds toward its clip. do not clip to people.` | Static, no refresh. The box is held still through the 1.6 s pause. |
+| S40 | 85.19 → 87.21 | `room +11 m²` → `room +12 m²` | Partial refresh at 86.3 ("growing"). No ":)" (the script note now matches). |
+| S44 | 94.87 → 97.29 | `room +14 m²` / `borrowed: next door :)` | Full refresh at 94.94. **The muted turn**, in Pleat's own literal, polite voice (22 characters). |
+| S52 | 115.04 → 117.87 (off screen during the S52i insert, 116.44–117.04) | `tip :) if you unclip,` / `it all springs back` | Full refresh at 115.24, under your pulling fingers. It is readable for 1.2 s before the insert and is still up on the cut back. It repeats S29 word for word, and that repetition *is* the dilemma. |
 
 **":)" count:** on it, done, tip (S15), thank you, tip (S29), borrowed, tip (S52) = 7. Over v1's 5, but each one is a refresh the plot needs. **Keep it to 7, and don't add more.**
 
@@ -91,7 +91,7 @@ Times are in seconds. Each lock point is the VO word the event lands on.
 
 ## 5. Packaging (S31; the box is not in the hook)
 
-- **Box:** kraft card #B8946A with embossed fold lines in a cross. **There is no "NEW" sticker.** v1's 0.62 s cut on a NEW badge traced the reference (CRITIQUE B1.7). The box appears once, at 64.7 s, as the "put it back" image.
+- **Box:** kraft card #B8946A with embossed fold lines in a cross. **There is no "NEW" sticker.** v1's 0.62 s cut on a NEW badge traced the reference (CRITIQUE B1.7). The box appears once, at 61.1 s, as the "put it back" image.
 - **Lid:** debossed "pleat 2"; on the side panel, the Mendle mark and the tagline `less to do.` (not legible in EP01).
 - **Inner rim small print:** `*pleat folds toward its clip. do not clip to people.` Build it as a texture on the plate at the size in §2. Its second sentence is the season's first "terms" joke, and EP05 pays it off.
 - **Inside flap** (the title card): a dashed fold line printed across the kraft, the words `FOLD HERE` above it, and a rubber-stamped `episode 01` (§6).

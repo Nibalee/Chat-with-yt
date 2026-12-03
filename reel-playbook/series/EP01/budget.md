@@ -1,6 +1,7 @@
-# FOLD HERE · EP01: budget (v2, script v07)
+# FOLD HERE · EP01: budget (v3, script v08)
 
-**Method:** the planning numbers in 06 §6.1–6.3, applied shot by shot to `shot_list.md` v2.
+**Method:** the planning numbers in 06 §6.1–6.3, applied shot by shot to `shot_list.md` v3.
+- **v3 (final pass):** S01b is a crop of S01a and S22 reuses the S20b plate, so neither costs a generation. S52i is a K image-to-video from the existing S46 keyframe: no new keyframes, +30 s of K. The bake-off swaps S20 (now a 1.3 s shot) for S52 (the pull that has to read muted).
 - Prices are **estimates from search summaries** (06 §2.2; master playbook R1). Replace them with real spend from the genlog after week 1. Genlog naming: `EP01_S###_T##_<tool><ver>_<dur>_<aspect>`.
 
 **What changed from v1:**
@@ -17,9 +18,10 @@
 
 | Type | Shots | Tool | Keyframes | Takes × length | Generated video |
 |---|---|---|---|---|---|
-| WIDE (moving) | S01, S39, S49 | K | 5 each = 15 | 4 × 5 s | 60 s |
-| WIDE (still / 2.5D) | S13, S19, S22, S30, S35, S38, S41, S45 | S | 5 each = 40 | — | 0 s |
-| FACE | S03, S10, S12, S20, S32, S42, S46, S48 | K | 6 each = 48 | 6 × 5 s | 240 s |
+| WIDE (moving) | S01a (S01b is a crop of it), S39, S49 | K | 5 each = 15 | 4 × 5 s | 60 s |
+| WIDE (still / 2.5D) | S13, S19, S20b (S22 reuses it), S30, S35, S38, S41, S45 | S | 5 each = 40 | — | 0 s |
+| FACE | S03, S10, S12, S20a, S32, S42, S46, S48 | K | 6 each = 48 | 6 × 5 s | 240 s |
+| FACE insert | S52i (from the S46 keyframe) | K | 0 | 6 × 5 s | 30 s |
 | MACRO | S07, S08 | O | 4 each = 8 | 3 × 6 s | 36 s |
 | MACRO | S18, S23 | K | 4 each = 8 | 3 × 5 s | 30 s |
 | HANDS | S02, S14, S33, S37, S51, S52 | K (start + end) | 12 each = 72 | 11–12 × 5 s | 345 s |
@@ -28,8 +30,8 @@
 | PHYS (K) | S26, S28 | K | 6 each = 12 | 8 × 5 s | 80 s |
 | PHYS (comp-primary) | S34, S43, S47, S50 | C (+ 3 O texture takes on S34) | 3 each = 12 | — | 18 s (O) |
 | UI plates P1–P6 + box + flap | S04, S11, S15, S21, S24, S29, S31, S40, S44, S53 | K (plates) / still | 18 | 2 × 5 s on 7 plates | 70 s |
-| **Bake-off** | S16, S09, S02, S20, on K and O | K + O | (shared) | 5 takes per shot per tool | K 100 s, O 120 s |
-| **Totals** | 52 shots | | **≈ 281 shot keyframes + ≈ 80 golden-set ≈ 361** | | **K ≈ 925 s · O ≈ 774 s · ≈ 1,700 s** |
+| **Bake-off** | S16, S09, S02, S52, on K and O | K + O | (shared) | 5 takes per shot per tool | K 100 s, O 120 s |
+| **Totals** | 54 shots + 1 insert | | **≈ 281 shot keyframes + ≈ 80 golden-set ≈ 361** | | **K ≈ 955 s · O ≈ 774 s · ≈ 1,730 s** |
 
 **Sense check:** 06 plans 1,400–1,800 s and 250–400 images per episode. v2 sits inside both ranges; v1 was over.
 
@@ -50,15 +52,15 @@
 
 | Line | Recommended | Emergency path* |
 |---|---|---|
-| Kling video, 925 s | $93 (range $65–130) | $65 |
+| Kling video, 955 s | $96 (range $67–134) | $67 |
 | Omni video, 774 s | $116 at 1080p | $54 at 720p, then upscale |
 | Keyframes (≈ 361) | $55 | $20 |
-| **Generation subtotal** | **$264** | **$139** |
-| Re-roll reserve: **40% on the hero O shots** (S09, S16, S27, S36: $54 → $22), **25% on the rest** ($210 → $52) | **$74** | $38 |
+| **Generation subtotal** | **$267** | **$141** |
+| Re-roll reserve: **40% on the hero O shots** (S09, S16, S27, S36: $54 → $22), **25% on the rest** ($213 → $53) | **$75** | $39 |
 | VO: a human actor, one 1.5 h session (ESTIMATE $150–350; get a quote; may cover 2 episodes) | $250 | $0 (your own voice) |
 | SFX: own foley plus a library subscription | $15 | $0 |
 | After Effects (comp-primary shots), if used | $23 | $0 (Fusion) |
-| **EP01 variable total** | **≈ $625** | **≈ $177** (+ $15 stock music) |
+| **EP01 variable total** | **≈ $630** | **≈ $180** (+ $15 stock music) |
 
 \***The emergency path is not a plan.** TTS plus stock music undercuts the anti-slop position the series rests on (CRITIQUE Test 8). Use it only to finish an episode that has lost its money.
 
@@ -70,11 +72,11 @@
 | DaVinci Resolve Studio (optional) | $295 | Free Resolve is enough for EP01 |
 | Name searches (USPTO TESS, UK IPO, app stores) | $0 | Do them before launch |
 
-**EP01 cash out, including one-offs (recommended path):** ≈ **$1,025–1,625**.
+**EP01 cash out, including one-offs (recommended path):** ≈ **$1,030–1,630**.
 
 ### 2.3 Season 1 and break-even (07 §5 assumptions; all ESTIMATES)
 
-**Season 1 cash:** EP01 $625 + EP02–EP08 at about $480 each (steady state: about 1,500 s of video, about 300 images, one VO session per 2 episodes) + music $700 ≈ **$4,700**. Time is about 100 + 7 × 45 ≈ **415 hours**.
+**Season 1 cash:** EP01 $630 + EP02–EP08 at about $480 each (steady state: about 1,500 s of video, about 300 images, one VO session per 2 episodes) + music $700 ≈ **$4,700**. Time is about 100 + 7 × 45 ≈ **415 hours**.
 
 **Income while Season 1 airs:**
 - At 0 → 10K followers, platform payouts are **$0**. 07 §5.2 estimates $0–500 a month, mostly affiliate links and maybe 1–2 small paid spots.
@@ -96,12 +98,12 @@
 |---|---|---|---|
 | Series bible and golden set | 15–25 h | **20 h** | YOU, DOT and PLEAT (v02, no wheel) sheets; plan v02; 5 set masters including Dot's flat at normal width |
 | Tool bake-off (4 shots × 2 tools + the 9:16 test) | — | **4 h** | The R1 go/no-go |
-| Script, scratch VO, lock | 5–7 h | **5 h** | v07 is locked; scratch read |
+| Script, scratch VO, lock | 5–7 h | **5 h** | v08 is locked; scratch read |
 | Beat board | 4–5 h | **2 h** | The shot list exists |
 | Keyframes plus fixes | 10–14 h | **12 h** | 361 images |
-| I2V generation and selects | 12–18 h | **14 h** | About 1,700 s, batched overnight |
+| I2V generation and selects | 12–18 h | **14 h** | About 1,730 s, batched overnight |
 | UI inserts (template build) | 12–20 h | **8 h** | E-paper with no typing and no timer; a refresh template plus 11 screens; the box and flap |
-| Comp-primary shots (S34, S43, S45 silhouette, S47 pinch, S50 dolly zoom, S19/S22 seam glows, S41 recede) | — | **10 h** | Planned comp, not fixes |
+| Comp-primary shots (S34, S43, S45 silhouette, S47 pinch, S50 dolly zoom, S19/S20b/S22 seam glows, S41 recede, the S01b crop) | — | **10 h** | Planned comp, not fixes |
 | VO, foley (peg, duvet IR, sheet crack, floor thump, china rattle), music spotting, mix | 6–9 h | **10 h** | |
 | Edit, grade (N0/B1/B2/B3/W, inside/outside cuts, crease glow) | 10–14 h | **13 h** | |
 | QC, muted 3-viewer test, export, 3 hook cuts, cover, posting | 2–3 h | **5 h** | |

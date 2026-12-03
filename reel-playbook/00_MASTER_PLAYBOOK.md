@@ -65,7 +65,7 @@ The evidence, all from search snippets:
   - 9:16 output and first/last-frame support are **unconfirmed**
   - one FAQ reports frame-rate wobble and a coin-flip success rate on complex physics
 - Kling 4.0 reportedly launched on 2026-10-15 (30 s clips, 10 keyframes). Its API and pricing are unclear, so it is **test-only**.
-- **Decision gate:** run a 4-shot bake-off on Kling and Omni before EP01 production: a body inside a folding duvet, a fitted-sheet fold, a hands shot, and a 4.5 s face hold. **Native 9:16 output and first/last-frame support are pass/fail for Omni.** If Omni fails, its shots move to Kling with the listed fallbacks. Four physics shots are comp-primary regardless. See `series/EP01/shot_list.md` §0 and `budget.md`.
+- **Decision gate:** run a 4-shot bake-off on Kling and Omni before EP01 production: a body inside a folding duvet, a fitted-sheet fold, a hands shot, and a hand gripping and pulling the device (EP01 S52, the ending that must read muted). **Native 9:16 output and first/last-frame support are pass/fail for Omni.** If Omni fails, its shots move to Kling with the listed fallbacks. Four physics shots are comp-primary regardless. See `series/EP01/shot_list.md` §0 and `budget.md`.
 
 **R2. Series concept.**
 - **FOLD HERE**, an AI clothes peg that folds anything. It combines 03 Direction A's look, 03 Direction B's blueprint-blue logic, 04's felt cast rules and 07's newsjack guardrails.
@@ -74,16 +74,16 @@ The evidence, all from search snippets:
 
 **R3. Shot count.**
 - The reference has **56 picture shots + 1 FX transition + 1 title**. That is 05's frame-verified count; the detector said 52–54 and the other chapters quote those.
-- **Not a target.** v1 matched the reference's count, and the critique rightly called it part of a trace. Cut as many shots as the story needs; most episodes will land between 40 and 60. EP01 v2 has 52 plus an in-world title.
+- **Not a target.** v1 matched the reference's count, and the critique rightly called it part of a trace. Cut as many shots as the story needs; most episodes will land between 40 and 60. EP01 (script v08) has 54, plus a 0.6 s insert and an in-world title: 56 picture segments. That equals the reference's 56 by coincidence (it came from the re-review's S01, S20 and S52 fixes); the beat map, not the count, is the test.
 
 **R4. Average shot length.**
 - The reference averages **2.24 s, median 2.08 s** (05). The 2.4 s figure in 03 and 04 came from detection.
-- **Not a target.** Pace comes from each act's job (EP01 v2: Act 1 at 2.1 s, Act 3 at 2.8 s; overall 2.34 s). Reaction-after-spectacle and hold-when-the-state-changes (05 §3) still apply.
+- **Not a target.** Pace comes from each act's job (EP01 v08: Act 1 at 1.9 s, Act 3 at 2.6 s; overall 2.10 s). Reaction-after-spectacle and hold-when-the-state-changes (05 §3) still apply.
 
 **R5. Pace and words.**
 - The reference has **351 words** (01; 06's "about 300" is superseded) at **171 WPM gross, 256 articulation**.
 - Plan at **about 145–170 WPM gross**. Episodes with more silent picture beats sit at the low end. The linter's 175 WPM estimate runs short; time scratch VO for real.
-- EP01 v2 has 292 words, 119 s of VO, 147 WPM.
+- EP01 (script v08) has 287 words, 115 s of VO, 150 WPM; runtime 2:01.2.
 
 **R6. Music under VO.**
 - **Carve and automate; never duck** (02 §4.1). This replaces 06 §3.9's "duck 8–12 dB".
